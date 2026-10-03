@@ -52,7 +52,6 @@ const departmentData = {
         description: 'ENG Core Software, organizasyonun yazılım geliştirme faaliyetlerini yürüten ana departmanıdır. Enjo CODE markası altında faaliyet göstermektedir.',
         activities: [
             'Yazılım geliştirme ve sistem mimarisi',
-            'Backend ve frontend uygulama geliştirme',
             'API ve mikroservis mimarileri',
             'Veritabanı yönetimi ve optimizasyonu'
         ]
@@ -63,11 +62,9 @@ const departmentData = {
         status: 'Aktif',
         statusClass: 'status-active',
         function: 'Elektronik sistemlerin tasarımı, geliştirilmesi ve entegrasyonunun gerçekleştirildiği teknik birimdir.',
-        description: 'Elektronik mühendislik alanında donanım tasarımı, devre analizi ve elektronik sistem entegrasyonu hizmetleri sunmaktadır.',
+        description: 'Elektronik mühendislik alanında donanım tasarımı, devre analizi ve elektronik sistem entegrasyonu ile ilgilenilmektedir.',
         activities: [
-            'PCB tasarım ve üretim',
             'Elektronik devre analizi',
-            'Gömülü sistem geliştirme',
             'Sensör ve ölçüm sistemleri'
         ]
     },
