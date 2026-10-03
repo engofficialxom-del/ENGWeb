@@ -619,6 +619,25 @@ html {
     border-top: 2px solid var(--color-border);
 }
 
+/* Developer Section */
+.developer-section {
+    margin-top: var(--space-5);
+    padding-top: var(--space-4);
+    border-top: 2px solid var(--color-border);
+    text-align: center;
+}
+
+.developer-info {
+    font-size: 1.05rem;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.developer-info strong {
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
 .structure-title {
     font-size: 1.75rem;
     font-weight: 600;
