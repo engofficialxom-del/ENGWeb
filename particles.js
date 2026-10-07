@@ -104,29 +104,32 @@ class Particle {
             this.x = Math.max(0, Math.min(this.canvas.width, this.x));
         }
         
-        // Reset if out of bounds or at bottom
-        if (this.y > canvasHeight) {
+        // Reset if reaches 80% of canvas height (stops before "Hoş Geldiniz")
+        if (this.y > canvasHeight * 0.8) {
             this.reset();
         }
     }
     
     draw(ctx) {
-        // Size decreases as particle goes down
-        const fadeStart = this.canvas.height * 0.5;
-        const fadeProgress = Math.max(0, (this.y - fadeStart) / (this.canvas.height - fadeStart));
-        const size = this.baseSize * (1 - fadeProgress * 0.7);
+        // Size decreases as particle goes down to 80% height
+        const fadeStart = this.canvas.height * 0.4;
+        const fadeEnd = this.canvas.height * 0.8;
+        const fadeProgress = Math.max(0, Math.min(1, (this.y - fadeStart) / (fadeEnd - fadeStart)));
+        const size = this.baseSize * (1 - fadeProgress * 0.8);
         
-        // Opacity also fades
-        const opacity = 1 - fadeProgress * 0.5;
+        // Opacity also fades dramatically
+        const opacity = 1 - fadeProgress;
+        
+        if (opacity <= 0.05) return; // Don't draw nearly invisible particles
         
         ctx.beginPath();
         ctx.arc(this.x, this.y, size, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(255, 255, 255, ${opacity * 0.8})`;
+        ctx.fillStyle = `rgba(255, 255, 255, ${opacity * 0.9})`;
         ctx.fill();
         
         // Add glow effect
-        ctx.shadowBlur = 10;
-        ctx.shadowColor = 'rgba(255, 255, 255, 0.5)';
+        ctx.shadowBlur = 8;
+        ctx.shadowColor = `rgba(255, 255, 255, ${opacity * 0.6})`;
     }
 }
 
