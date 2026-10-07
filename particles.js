@@ -18,8 +18,21 @@ class ParticleSystem {
     }
     
     resize() {
-        this.canvas.width = this.canvas.offsetWidth;
-        this.canvas.height = this.canvas.offsetHeight;
+        // High DPI support for retina displays
+        const dpr = window.devicePixelRatio || 1;
+        const rect = this.canvas.getBoundingClientRect();
+        
+        this.canvas.width = rect.width * dpr;
+        this.canvas.height = rect.height * dpr;
+        
+        this.canvas.style.width = rect.width + 'px';
+        this.canvas.style.height = rect.height + 'px';
+        
+        this.ctx.scale(dpr, dpr);
+        
+        // Enable smooth rendering
+        this.ctx.imageSmoothingEnabled = true;
+        this.ctx.imageSmoothingQuality = 'high';
     }
     
     init() {
@@ -82,14 +95,34 @@ class Particle {
         
         if (opacity <= 0.1 || size <= 0.5) return;
         
+        // Create radial gradient for smooth, quality snow effect
+        const gradient = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, size);
+        gradient.addColorStop(0, `rgba(255, 255, 255, ${opacity * 0.9})`);
+        gradient.addColorStop(0.5, `rgba(255, 255, 255, ${opacity * 0.6})`);
+        gradient.addColorStop(1, `rgba(255, 255, 255, 0)`);
+        
+        // Enable smooth rendering
+        ctx.save();
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+        
+        // Draw with gradient
         ctx.beginPath();
-        ctx.arc(this.x, this.y, size, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(255, 255, 255, ${opacity * 0.9})`;
+        ctx.arc(this.x, this.y, size * 1.5, 0, Math.PI * 2);
+        ctx.fillStyle = gradient;
         ctx.fill();
         
-        // Subtle glow
-        ctx.shadowBlur = 6;
-        ctx.shadowColor = `rgba(255, 255, 255, ${opacity * 0.4})`;
+        // Add soft glow
+        ctx.shadowBlur = 15;
+        ctx.shadowColor = `rgba(255, 255, 255, ${opacity * 0.3})`;
+        
+        // Draw inner core for definition
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, size * 0.6, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 255, 255, ${opacity * 0.95})`;
+        ctx.fill();
+        
+        ctx.restore();
     }
 }
 
