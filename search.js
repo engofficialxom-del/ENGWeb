@@ -138,7 +138,7 @@ function displayResults(results, query) {
 function highlightText(text, query) {
     if (!query) return text;
     const regex = new RegExp(`(${escapeRegex(query)})`, 'gi');
-    return text.replace(regex, '<strong style="color: var(--color-accent); font-weight: 600;">$1</strong>');
+    return text.replace(regex, '<strong>$1</strong>');
 }
 
 function escapeRegex(string) {
