@@ -42,8 +42,18 @@ class ParticleSystem {
     
     init() {
         this.particles = [];
-        for (let i = 0; i < this.particleCount; i++) {
-            this.particles.push(new Particle(this.canvas));
+        // Create grid layout instead of random positions
+        const cols = 20; // Number of columns
+        const rows = 15; // Number of rows
+        const spacingX = this.canvas.width / (cols + 1);
+        const spacingY = (this.canvas.height * 0.8) / (rows + 1);
+        
+        for (let row = 1; row <= rows; row++) {
+            for (let col = 1; col <= cols; col++) {
+                const x = col * spacingX;
+                const y = row * spacingY;
+                this.particles.push(new Particle(this.canvas, x, y));
+            }
         }
     }
     
@@ -60,11 +70,11 @@ class ParticleSystem {
 }
 
 class Particle {
-    constructor(canvas) {
+    constructor(canvas, x, y) {
         this.canvas = canvas;
-        this.x = Math.random() * canvas.width;
-        this.y = Math.random() * canvas.height;
-        this.baseSize = Math.random() * 2 + 2; // Slightly bigger base size
+        this.x = x;
+        this.y = y;
+        this.baseSize = 2.5; // Consistent base size
     }
     
     update(mouse, canvasHeight) {
