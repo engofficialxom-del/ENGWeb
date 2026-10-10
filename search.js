@@ -9,7 +9,7 @@ const searchData = [
     { title: 'NetFork85 Markası', category: 'Hakkımızda', description: 'İş ortağı katılımıyla hedeflenen marka (10 Mart 2024)', url: 'index.html#about', keywords: 'netfork85 marka 2024 iş ortağı' },
     { title: 'ENG Kısaltması', category: 'Hakkımızda', description: 'Engineer Networking Generation kısaltması', url: 'index.html#about', keywords: 'eng kısaltma engineer networking generation' },
     { title: 'ENG Core Ecosystem', category: 'Birlik', description: 'Ana operasyonel yapı ve ekosistem birliği (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon birlik' },
-    { title: 'IDRA (Independent Divisions and Research Arms)', category: 'Birlik', description: 'Araştırma departmanlarını birleştiren bağımsız birimler kolları (10 Ekim 2026)', url: 'index.html#about', keywords: 'idra independent divisions research arms bağımsız birimler araştırma kolları 10 ekim 2026 birlik fizik kimya' },
+    { title: 'IDRA (Independent Divisions and Research Arms)', category: 'Birlik', description: 'Araştırma departmanlarını birleştiren bağımsız birimler kolları (10 Ekim 2026)', url: 'department.html?dept=idra', keywords: 'idra independent divisions research arms bağımsız birimler araştırma kolları 10 ekim 2026 birlik fizik kimya' },
     { title: 'Geliştirici', category: 'Hakkımızda', description: 'Selman Egemen ÖZTÜRK - Web sitesi geliştiricisi', url: 'index.html#about', keywords: 'geliştirici developer selman egemen öztürk' },
     
     // Departmanlar - ENG Core Ecosystem

@@ -34,6 +34,29 @@ const departmentData = {
             }
         ]
     },
+    'idra': {
+        title: 'IDRA - Independent Divisions and Research Arms',
+        titleTr: 'Bağımsız Birimler ve Araştırma Kolları',
+        logo: 'images/amblem-eng.png',
+        status: 'Araştırma Birliği',
+        statusClass: 'status-main',
+        function: 'Temel bilimler ve disiplinler arası araştırma departmanlarını ortak bir çatı altında birleştiren bağımsız araştırma kolları birliğidir.',
+        description: '10 Ekim 2026 tarihinde, fizik, kimya ve ileri teknoloji araştırmaları alanında faaliyet gösteren departmanları bir araya getirmek amacıyla oluşturulmuştur. IDRA bünyesindeki birimler, özerk çalışma yapısı ile temel bilimler ve uygulamalı araştırmalarda bağımsızlık sergiler.',
+        subdepartments: [
+            {
+                name: 'ENG Institute of Physics and Chemistry',
+                logo: 'images/eng-atom.png',
+                url: 'department.html?dept=institute-physics',
+                description: 'Temel bilimler araştırma enstitüsü'
+            },
+            {
+                name: 'ENG Teams Volker Groups',
+                logo: 'images/teams-volker.png',
+                url: 'department.html?dept=teams-volker',
+                description: 'Grup bazlı iş birliği platformu (Geçici kapalı)'
+            }
+        ]
+    },
     'teams-volker': {
         title: 'ENG Teams Volker Groups',
         logo: 'images/teams-volker.png',
@@ -142,6 +165,7 @@ function loadDepartment() {
                 <div class="dept-hero-header">
                     <div class="dept-hero-text">
                         <h1 class="page-title">${dept.title}</h1>
+                        ${dept.titleTr ? `<p class="page-subtitle" style="color: var(--color-text-secondary); margin-top: var(--space-2);">${dept.titleTr}</p>` : ''}
                         <span class="service-status ${dept.statusClass}">${dept.status}</span>
                     </div>
                     ${dept.logo ? `<img src="${dept.logo}" alt="${dept.title}" class="dept-hero-logo">` : ''}
