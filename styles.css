@@ -875,6 +875,14 @@ html {
     .dept-mini-name {
         font-size: 0.85rem;
     }
+    
+    .dept-logo-item::after {
+        display: none; /* Mobilde tooltip gizle */
+    }
+    
+    .dept-logo-item:active {
+        transform: scale(0.98);
+    }
 }
 
 /* Department Logo List */
@@ -893,12 +901,37 @@ html {
     border: 1px solid var(--color-card-border);
     border-radius: 6px;
     text-decoration: none;
-    transition: background-color 0.2s, border-color 0.2s;
+    transition: all 0.3s ease;
+    position: relative;
+    cursor: pointer;
 }
 
 .dept-logo-item:hover {
     background-color: var(--color-card-bg);
     border-color: var(--color-accent);
+    transform: translateX(8px);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+.dept-logo-item::after {
+    content: 'Detayları görüntüle';
+    position: absolute;
+    right: 50px;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #000000;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dept-logo-item:hover::after {
+    opacity: 1;
 }
 
 .dept-mini-logo {
@@ -913,6 +946,11 @@ html {
     color: var(--color-text-primary);
     font-size: 0.95rem;
     font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.dept-logo-item:hover .dept-mini-name {
+    color: #ffffff;
 }
 
 .dept-mini-arrow {
@@ -920,6 +958,12 @@ html {
     font-size: 1.1rem;
     font-weight: bold;
     flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.dept-logo-item:hover .dept-mini-arrow {
+    transform: translateX(5px);
+    color: #ffffff;
 }
 
 /* Page Hero */
