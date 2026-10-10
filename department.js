@@ -3,7 +3,7 @@ const departmentData = {
     'core-ecosystem': {
         title: 'ENG Core Ecosystem',
         logo: 'images/core.png',
-        status: 'Ana Yapı',
+        status: 'Departman Ekosistemi',
         statusClass: 'status-main',
         function: 'Engineer Networking Generation organizasyonunun ana operasyonel yapısını oluşturan ekosistem birliğidir.',
         description: 'ENG Core Ecosystem, yazılım, elektronik, otomasyon ve e-ticaret alanlarında faaliyet gösteren tüm çekirdek departmanları bünyesinde barındıran ana organizasyonel yapıdır. 20 Aralık 2025 tarihinde marka kimliğinin daha kapsayıcı bir ifadeye kavuşması amacıyla oluşturulmuştur.',
