@@ -880,8 +880,21 @@ html {
         display: none; /* Mobilde tooltip gizle */
     }
     
-    .dept-logo-item:active {
-        transform: scale(0.98);
+    /* Touch interaction for mobile */
+    .dept-logo-item.touch-active {
+        background-color: var(--color-card-bg);
+        border-color: var(--color-accent);
+        transform: translateX(8px);
+        box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+    }
+    
+    .dept-logo-item.touch-active .dept-mini-arrow {
+        transform: translateX(5px);
+        color: #ffffff;
+    }
+    
+    .dept-logo-item.touch-active .dept-mini-name {
+        color: #ffffff;
     }
 }
 

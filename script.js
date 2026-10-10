@@ -60,3 +60,31 @@ window.addEventListener('load', function() {
 if ('scrollRestoration' in history) {
     history.scrollRestoration = 'manual';
 }
+
+// Mobile touch interaction for department cards
+document.addEventListener('DOMContentLoaded', function() {
+    const deptCards = document.querySelectorAll('.dept-logo-item');
+    
+    if (deptCards.length > 0 && 'ontouchstart' in window) {
+        let activeCard = null;
+        
+        deptCards.forEach(card => {
+            card.addEventListener('touchstart', function(e) {
+                // Remove active class from all cards
+                deptCards.forEach(c => c.classList.remove('touch-active'));
+                
+                // Add active class to touched card
+                this.classList.add('touch-active');
+                activeCard = this;
+            });
+        });
+        
+        // Remove active class when touching outside
+        document.addEventListener('touchstart', function(e) {
+            if (!e.target.closest('.dept-logo-item')) {
+                deptCards.forEach(c => c.classList.remove('touch-active'));
+                activeCard = null;
+            }
+        });
+    }
+});
