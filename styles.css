@@ -796,6 +796,15 @@ html {
     border-bottom: 2px solid var(--color-border);
 }
 
+.structure-subtitle {
+    font-size: 0.9rem;
+    color: #666666;
+    font-style: italic;
+    text-align: center;
+    margin-top: var(--space-1);
+    margin-bottom: var(--space-2);
+}
+
 .structure-list {
     list-style: none;
     padding: 0;
