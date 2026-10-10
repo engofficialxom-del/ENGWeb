@@ -8,25 +8,36 @@ const searchData = [
     { title: 'Enjo CODE', category: 'Hakkımızda', description: 'İlk girişim için belirlenen isim (2023)', url: 'index.html#about', keywords: 'enjo code başlangıç 2023' },
     { title: 'NetFork85 Markası', category: 'Hakkımızda', description: 'İş ortağı katılımıyla hedeflenen marka (10 Mart 2024)', url: 'index.html#about', keywords: 'netfork85 marka 2024 iş ortağı' },
     { title: 'ENG Kısaltması', category: 'Hakkımızda', description: 'Engineer Networking Generation kısaltması', url: 'index.html#about', keywords: 'eng kısaltma engineer networking generation' },
-    { title: 'ENG Core Ecosystem', category: 'Hakkımızda', description: 'Yeniden markalaştırma (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon' },
+    { title: 'ENG Core Ecosystem', category: 'Hakkımızda', description: 'Ana operasyonel yapı ve ekosistem birliği (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon' },
+    { title: 'Geliştirici', category: 'Hakkımızda', description: 'Selman Egemen ÖZTÜRK - Web sitesi geliştiricisi', url: 'index.html#about', keywords: 'geliştirici developer selman egemen öztürk' },
     
     // Departmanlar - ENG Core Ecosystem
-    { title: 'ENG Core Software (Enjo CODE)', category: 'Departman', description: 'Yazılım geliştirme ve sistem mimarisi departmanı', url: 'department.html?dept=core-software', keywords: 'yazılım software enjo code geliştirme backend frontend' },
-    { title: 'ENG Core Electronics', category: 'Departman', description: 'Elektronik sistemlerin tasarımı ve geliştirilmesi', url: 'department.html?dept=core-electronics', keywords: 'elektronik electronics pcb devre gömülü sistem' },
-    { title: 'ENG Core Automations', category: 'Departman', description: 'Endüstriyel otomasyon ve süreç kontrolü', url: 'department.html?dept=core-automations', keywords: 'otomasyon automation plc scada iot endüstri' },
-    { title: 'ENG Core E-commerce System', category: 'Departman', description: 'Dijital ticaret platformları ve e-ticaret altyapı çözümleri', url: 'department.html?dept=core-ecommerce', keywords: 'e-ticaret ecommerce dijital ticaret online satış ödeme platform' },
+    { title: 'ENG Core Software (Enjo CODE)', category: 'Departman', description: 'Yazılım geliştirme ve sistem mimarisi departmanı', url: 'department.html?dept=core-software', keywords: 'yazılım software enjo code geliştirme api mikroservis veritabanı' },
+    { title: 'ENG Core Electronics', category: 'Departman', description: 'Elektronik sistemlerin tasarımı ve geliştirilmesi', url: 'department.html?dept=core-electronics', keywords: 'elektronik electronics devre analizi sensör ölçüm' },
+    { title: 'ENG Core Automations', category: 'Departman', description: 'Endüstriyel otomasyon ve süreç kontrolü (Planlanıyor)', url: 'department.html?dept=core-automations', keywords: 'otomasyon automation plc scada iot endüstri akıllı sistem' },
+    { title: 'ENG Core E-commerce System', category: 'Departman', description: 'Dijital ticaret platformları ve e-ticaret altyapı çözümleri (Planlanıyor)', url: 'department.html?dept=core-ecommerce', keywords: 'e-ticaret ecommerce dijital ticaret online satış ödeme platform envanter sipariş' },
     
     // Departmanlar - Bağımsız Birimler
-    { title: 'ENG Institute of Physics and Chemistry', category: 'Departman', description: 'Temel bilimler araştırma enstitüsü', url: 'department.html?dept=institute-physics', keywords: 'fizik chemistry kimya araştırma enstitü bilim malzeme enerji' },
-    { title: 'ENG Teams Volker Groups', category: 'Departman', description: 'Grup bazlı iş birliği platformu (Geçici kapalı)', url: 'department.html?dept=teams-volker', keywords: 'teams volker grup iş birliği kapalı 5 eylül 2026' },
+    { title: 'Bağımsız Birimler ve Araştırma Kolları', category: 'Organizasyon', description: 'Independent Divisions and Research Arms', url: 'index.html#about', keywords: 'bağımsız birimler araştırma independent divisions research arms' },
+    { title: 'ENG Institute of Physics and Chemistry', category: 'Departman', description: 'Temel bilimler araştırma enstitüsü (Planlanıyor)', url: 'department.html?dept=institute-physics', keywords: 'fizik physics chemistry kimya araştırma enstitü bilim malzeme enerji' },
+    { title: 'ENG Teams Volker Groups', category: 'Departman', description: 'Grup bazlı iş birliği platformu (Geçici kapalı - 5 Eylül 2026)', url: 'department.html?dept=teams-volker', keywords: 'teams volker grup iş birliği kapalı 5 eylül 2026 yasa dışı adres sorgulama' },
     
     // Hizmetler - Yazılım Altyapıları
+    { title: 'Yazılım Altyapıları', category: 'Sayfa', description: 'Güvenli ve ölçeklenebilir yazılım altyapılarımız', url: 'index.html#services', keywords: 'yazılım altyapı hizmetler services infrastructure' },
     { title: 'NetFork85', category: 'Yazılım Altyapısı', description: 'Sunucu işlemleri ve üye kaydı altyapısı (İş birliği sona erdi)', url: 'index.html#services', keywords: 'netfork85 sunucu üye kayıt altyapı sona erdi' },
-    { title: 'XOM TLS', category: 'Yazılım Altyapısı', description: 'Geliştirme aşamasında olan sistem (Lansman: 20 Mart 2027)', url: 'index.html#services', keywords: 'xom tls güvenlik ticari operasyon 2027 lansman engcm' },
+    { title: 'XOM TLS', category: 'Yazılım Altyapısı', description: 'Geliştirme aşamasında olan sistem (Çıkış: 20 Mart 2027)', url: 'index.html#services', keywords: 'xom tls güvenlik ticari operasyon 2027 çıkış tarihi engcm' },
+    
+    // İletişim
+    { title: 'İletişim', category: 'Sayfa', description: 'Bize ulaşın - E-posta iletişim bilgileri', url: 'index.html#contact', keywords: 'iletişim contact e-posta email engofficial' },
     
     // Özel Konular
-    { title: 'ENGCM', category: 'Yönetim', description: 'Engineer Networking Generation Core Management - Çekirdek Yönetmenlik', url: 'index.html#about', keywords: 'engcm yönetim management çekirdek' },
-    { title: 'Depilia Server', category: 'Partner', description: 'İş ortağı şirket', url: 'index.html', keywords: 'depilia server partner ortak şirket' }
+    { title: 'ENGCM', category: 'Yönetim', description: 'Engineer Networking Generation Core Management - Çekirdek Yönetmenlik', url: 'index.html#about', keywords: 'engcm yönetim management çekirdek core' },
+    { title: 'Depilia Server', category: 'Partner', description: 'İş ortağı şirket', url: 'index.html', keywords: 'depilia server partner ortak şirket' },
+    
+    // Tarihler
+    { title: 'Kuruluş Tarihi', category: 'Tarih', description: 'Yazılım ekosistemine ilgi 2023 yılında başladı', url: 'index.html#about', keywords: '2023 başlangıç kuruluş tarih' },
+    { title: 'Marka Evrimi', category: 'Tarih', description: 'ENG Core Ecosystem olarak yeniden markalaşma (20 Aralık 2025)', url: 'index.html#about', keywords: '20 aralık 2025 marka evrim' },
+    { title: 'Organizasyonel Yeniden Yapılanma', category: 'Tarih', description: 'Operasyonel birimler netleştirildi (8 Mart 2026)', url: 'index.html#about', keywords: '8 mart 2026 yapılanma organizasyon' }
 ];
 
 // Search Functionality
