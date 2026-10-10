@@ -46,12 +46,24 @@ document.addEventListener('DOMContentLoaded', function() {
     const searchInput = document.getElementById('searchInput');
     const searchClear = document.getElementById('searchClear');
     const searchResults = document.getElementById('searchResults');
+    let searchTimeout = null;
+    let isMobile = window.innerWidth <= 768;
+    
+    // Update mobile check on resize
+    window.addEventListener('resize', function() {
+        isMobile = window.innerWidth <= 768;
+    });
     
     if (!searchInput) return;
     
     // Input event
     searchInput.addEventListener('input', function() {
         const query = this.value.trim().toLowerCase();
+        
+        // Clear previous timeout
+        if (searchTimeout) {
+            clearTimeout(searchTimeout);
+        }
         
         // Show/hide clear button
         searchClear.style.display = query ? 'flex' : 'none';
@@ -90,6 +102,13 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Display results
         displayResults(results, query);
+        
+        // Auto-hide on mobile after 3 seconds of results showing
+        if (isMobile && results.length > 0) {
+            searchTimeout = setTimeout(function() {
+                searchResults.classList.remove('active');
+            }, 3000);
+        }
     });
     
     // Clear button
