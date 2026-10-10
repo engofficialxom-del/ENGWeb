@@ -8,7 +8,8 @@ const searchData = [
     { title: 'Enjo CODE', category: 'Hakkımızda', description: 'İlk girişim için belirlenen isim (2023)', url: 'index.html#about', keywords: 'enjo code başlangıç 2023' },
     { title: 'NetFork85 Markası', category: 'Hakkımızda', description: 'İş ortağı katılımıyla hedeflenen marka (10 Mart 2024)', url: 'index.html#about', keywords: 'netfork85 marka 2024 iş ortağı' },
     { title: 'ENG Kısaltması', category: 'Hakkımızda', description: 'Engineer Networking Generation kısaltması', url: 'index.html#about', keywords: 'eng kısaltma engineer networking generation' },
-    { title: 'ENG Core Ecosystem', category: 'Hakkımızda', description: 'Ana operasyonel yapı ve ekosistem birliği (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon' },
+    { title: 'ENG Core Ecosystem', category: 'Birlik', description: 'Ana operasyonel yapı ve ekosistem birliği (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon birlik' },
+    { title: 'IDRA (Independent Divisions and Research Arms)', category: 'Birlik', description: 'Araştırma departmanlarını birleştiren bağımsız birimler kolları (10 Ekim 2026)', url: 'index.html#about', keywords: 'idra independent divisions research arms bağımsız birimler araştırma kolları 10 ekim 2026 birlik fizik kimya' },
     { title: 'Geliştirici', category: 'Hakkımızda', description: 'Selman Egemen ÖZTÜRK - Web sitesi geliştiricisi', url: 'index.html#about', keywords: 'geliştirici developer selman egemen öztürk' },
     
     // Departmanlar - ENG Core Ecosystem
@@ -18,9 +19,8 @@ const searchData = [
     { title: 'ENG Core E-commerce System', category: 'Departman', description: 'Dijital ticaret platformları ve e-ticaret altyapı çözümleri (Planlanıyor)', url: 'department.html?dept=core-ecommerce', keywords: 'e-ticaret ecommerce dijital ticaret online satış ödeme platform envanter sipariş' },
     
     // Departmanlar - Bağımsız Birimler
-    { title: 'Bağımsız Birimler ve Araştırma Kolları', category: 'Organizasyon', description: 'Independent Divisions and Research Arms', url: 'index.html#about', keywords: 'bağımsız birimler araştırma independent divisions research arms' },
-    { title: 'ENG Institute of Physics and Chemistry', category: 'Departman', description: 'Temel bilimler araştırma enstitüsü (Planlanıyor)', url: 'department.html?dept=institute-physics', keywords: 'fizik physics chemistry kimya araştırma enstitü bilim malzeme enerji' },
-    { title: 'ENG Teams Volker Groups', category: 'Departman', description: 'Grup bazlı iş birliği platformu (Geçici kapalı - 5 Eylül 2026)', url: 'department.html?dept=teams-volker', keywords: 'teams volker grup iş birliği kapalı 5 eylül 2026 yasa dışı adres sorgulama' },
+    { title: 'ENG Institute of Physics and Chemistry', category: 'Departman', description: 'Temel bilimler araştırma enstitüsü (Planlanıyor)', url: 'department.html?dept=institute-physics', keywords: 'fizik physics chemistry kimya araştırma enstitü bilim malzeme enerji idra' },
+    { title: 'ENG Teams Volker Groups', category: 'Departman', description: 'Grup bazlı iş birliği platformu (Geçici kapalı - 5 Eylül 2026)', url: 'department.html?dept=teams-volker', keywords: 'teams volker grup iş birliği kapalı 5 eylül 2026 yasa dışı adres sorgulama idra' },
     
     // Hizmetler - Yazılım Altyapıları
     { title: 'Yazılım Altyapıları', category: 'Sayfa', description: 'Güvenli ve ölçeklenebilir yazılım altyapılarımız', url: 'index.html#services', keywords: 'yazılım altyapı hizmetler services infrastructure' },
@@ -37,7 +37,8 @@ const searchData = [
     // Tarihler
     { title: 'Kuruluş Tarihi', category: 'Tarih', description: 'Yazılım ekosistemine ilgi 2023 yılında başladı', url: 'index.html#about', keywords: '2023 başlangıç kuruluş tarih' },
     { title: 'Marka Evrimi', category: 'Tarih', description: 'ENG Core Ecosystem olarak yeniden markalaşma (20 Aralık 2025)', url: 'index.html#about', keywords: '20 aralık 2025 marka evrim' },
-    { title: 'Organizasyonel Yeniden Yapılanma', category: 'Tarih', description: 'Operasyonel birimler netleştirildi (8 Mart 2026)', url: 'index.html#about', keywords: '8 mart 2026 yapılanma organizasyon' }
+    { title: 'Organizasyonel Yeniden Yapılanma', category: 'Tarih', description: 'Operasyonel birimler netleştirildi (8 Mart 2026)', url: 'index.html#about', keywords: '8 mart 2026 yapılanma organizasyon' },
+    { title: 'IDRA Kuruluşu', category: 'Tarih', description: 'Araştırma departmanları birliği oluşturuldu (10 Ekim 2026)', url: 'index.html#about', keywords: '10 ekim 2026 idra araştırma birliği' }
 ];
 
 // Search Functionality
