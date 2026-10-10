@@ -732,12 +732,120 @@ html {
     border-top: 2px solid var(--color-border);
 }
 
+/* Holding Section */
+.holding-section {
+    text-align: center;
+    margin-bottom: var(--space-5);
+}
+
+.holding-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-3);
+}
+
+.holding-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.holding-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.holding-line {
+    width: 300px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+    margin: 0 auto var(--space-3);
+}
+
+.holding-arrows {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    margin: var(--space-3) 0;
+}
+
+.arrow-down {
+    width: 40px;
+    height: 60px;
+    color: var(--color-accent);
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .holding-header {
+        flex-direction: column;
+        gap: var(--space-2);
+    }
+    
+    .holding-title {
+        font-size: 1rem;
+    }
+    
+    .holding-line {
+        width: 200px;
+    }
+    
+    .holding-arrows {
+        gap: 80px;
+    }
+}
+
 /* Developer Section */
 .developer-section {
     margin-top: var(--space-5);
     padding-top: var(--space-4);
     border-top: 2px solid var(--color-border);
-    text-align: center;
+}
+
+.developer-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+}
+
+.developer-logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.developer-text {
+    text-align: left;
+}
+
+.developer-title {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-1);
+    line-height: 1.4;
+}
+
+.developer-name {
+    font-size: 1.1rem;
+    color: var(--color-accent);
+    font-weight: 600;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .developer-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .developer-text {
+        text-align: center;
+    }
 }
 
 .developer-info {
