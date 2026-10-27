@@ -23,12 +23,21 @@ const searchData = [
     { title: 'ENG Teams Volker Groups', category: 'Departman', description: 'Grup bazlı iş birliği platformu (Geçici kapalı - 5 Eylül 2026)', url: 'department.html?dept=teams-volker', keywords: 'teams volker grup iş birliği kapalı 5 eylül 2026 yasa dışı adres sorgulama idra' },
     
     // Hizmetler - Yazılım Altyapıları
-    { title: 'Yazılım Altyapıları', category: 'Sayfa', description: 'Güvenli ve ölçeklenebilir yazılım altyapılarımız', url: 'index.html#services', keywords: 'yazılım altyapı hizmetler services infrastructure' },
-    { title: 'NetFork85', category: 'Yazılım Altyapısı', description: 'Sunucu işlemleri ve üye kaydı altyapısı (İş birliği sona erdi)', url: 'index.html#services', keywords: 'netfork85 sunucu üye kayıt altyapı sona erdi' },
-    { title: 'XOM TLS', category: 'Yazılım Altyapısı', description: 'Geliştirme aşamasında olan sistem (Çıkış: 20 Mart 2027)', url: 'index.html#services', keywords: 'xom tls güvenlik ticari operasyon 2027 çıkış tarihi engcm' },
+    { title: 'Yazılım Altyapıları', category: 'Sayfa', description: 'Güvenli ve ölçeklenebilir yazılım altyapılarımız', url: 'projects.html', keywords: 'yazılım altyapı hizmetler services infrastructure' },
+    { title: 'NetFork85', category: 'Yazılım Altyapısı', description: 'Sunucu işlemleri ve üye kaydı altyapısı (İş birliği sona erdi)', url: 'projects.html', keywords: 'netfork85 sunucu üye kayıt altyapı sona erdi' },
+    { title: 'XOM TLS', category: 'Yazılım Altyapısı', description: 'Geliştirme aşamasında olan sistem (Çıkış: 20 Mart 2027)', url: 'projects.html', keywords: 'xom tls güvenlik ticari operasyon 2027 çıkış tarihi engcm' },
+    
+    // Projeler
+    { title: 'Projeler', category: 'Sayfa', description: 'ENG bünyesinde geliştirilen ve yürütülen projeler', url: 'projects.html', keywords: 'projeler projects geliştirme' },
+    { title: 'Projelerimiz', category: 'Sayfa', description: 'RC Uçak ve Yazılım Altyapı projeleri', url: 'index.html#projects', keywords: 'projelerimiz projects rc uçak yazılım' },
+    
+    // RC Uçak Projesi
+    { title: 'Lumini R-01', category: 'RC Uçak Projesi', description: 'Uzaktan kumandalı uçak projesi - Modern aviyonik sistemler (Geliştirme Aşamasında)', url: 'projects.html', keywords: 'lumini r-01 rc uçak uzaktan kumanda aviyonik geliştirme 5 nisan 2026' },
+    { title: 'RC Uçak Projesi', category: 'Proje', description: 'Uzaktan kumandalı uçak tasarım ve geliştirme projesi', url: 'projects.html', keywords: 'rc uçak radio control uzaktan kumanda tasarım model aviyonik' },
     
     // İletişim
-    { title: 'İletişim', category: 'Sayfa', description: 'Bize ulaşın - E-posta iletişim bilgileri', url: 'index.html#contact', keywords: 'iletişim contact e-posta email engofficial' },
+    { title: 'İletişim', category: 'Sayfa', description: 'Bize ulaşın - E-posta ve telefon iletişim bilgileri', url: 'index.html#contact', keywords: 'iletişim contact e-posta email telefon phone engofficial' },
+    { title: 'Telefon', category: 'İletişim', description: 'Telefon: +90 530 652 79 62 (Türkiye)', url: 'index.html#contact', keywords: 'telefon phone iletişim türkiye 05306527962' },
     
     // Özel Konular
     { title: 'ENGCM', category: 'Yönetim', description: 'Engineer Networking Generation Core Management - Çekirdek Yönetmenlik', url: 'index.html#about', keywords: 'engcm yönetim management çekirdek core' },
