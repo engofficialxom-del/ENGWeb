@@ -51,7 +51,7 @@ body {
     border-bottom: 1px solid var(--color-border);
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 1000;
     box-shadow: 0 1px 3px var(--color-shadow);
 }
 
@@ -140,7 +140,7 @@ body {
     max-height: 400px;
     overflow-y: auto;
     box-shadow: 0 8px 24px var(--color-shadow);
-    z-index: 1000;
+    z-index: 2000;
     display: none;
 }
 
@@ -292,6 +292,7 @@ body {
     width: 100%;
     height: 100%;
     z-index: 1;
+    pointer-events: none;
 }
 
 .hero-content {
