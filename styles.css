@@ -529,6 +529,14 @@ body {
         min-height: 400px;
     }
     
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
     .footer-content {
         flex-direction: column;
         text-align: center;
@@ -538,11 +546,34 @@ body {
         flex-direction: column;
         gap: var(--space-1);
     }
+    
+    .container {
+        padding: 0 var(--space-3);
+    }
+    
+    /* Prevent horizontal overflow */
+    body {
+        overflow-x: hidden;
+    }
+    
+    * {
+        max-width: 100%;
+    }
+    
+    img {
+        height: auto;
+    }
+    
+    /* Responsive tables and pre */
+    table, pre {
+        overflow-x: auto;
+        display: block;
+    }
 }
 
 @media (max-width: 480px) {
     .container {
-        padding: 0 var(--space-3);
+        padding: 0 var(--space-2);
     }
     
     .logo img {
@@ -551,6 +582,22 @@ body {
     
     .partner-logo {
         height: 32px;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .section-description {
+        font-size: 0.9rem;
     }
 }
 
@@ -1718,5 +1765,91 @@ html {
     
     .project-preview-title {
         font-size: 1.25rem;
+    }
+}
+
+
+/* Extra Mobile Fixes */
+@media (max-width: 768px) {
+    /* Prevent horizontal scroll */
+    html, body {
+        overflow-x: hidden;
+        max-width: 100vw;
+    }
+    
+    .container {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+    
+    /* Fix hero section */
+    .hero-content {
+        padding: 0 var(--space-2);
+    }
+    
+    /* Fix page title on mobile */
+    .page-title {
+        font-size: 1.75rem !important;
+        word-break: break-word;
+    }
+    
+    /* Fix project preview cards */
+    .project-preview-card {
+        margin: 0;
+        width: 100%;
+    }
+    
+    /* Fix department cards */
+    .dept-section {
+        overflow-x: hidden;
+    }
+    
+    /* Fix organizational structure */
+    .organizational-structure {
+        overflow-x: hidden;
+    }
+    
+    .section-main-logo {
+        max-width: 100px;
+        height: auto;
+    }
+    
+    /* Fix images */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* Fix buttons */
+    .btn, .project-preview-btn, .dept-learn-more-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Extra small screens */
+    .hero-title {
+        font-size: 1.5rem !important;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9rem !important;
+    }
+    
+    .section-title {
+        font-size: 1.5rem !important;
+    }
+    
+    .developer-title {
+        font-size: 0.75rem !important;
+    }
+    
+    .developer-name {
+        font-size: 0.95rem !important;
+    }
+    
+    .holding-title {
+        font-size: 0.9rem !important;
     }
 }
