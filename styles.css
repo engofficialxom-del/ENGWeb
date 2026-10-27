@@ -267,6 +267,9 @@ body {
     border: none;
     cursor: pointer;
     padding: var(--space-2);
+    position: relative;
+    z-index: 2100;
+    pointer-events: auto;
 }
 
 .mobile-menu-toggle span {
@@ -508,6 +511,7 @@ body {
         box-shadow: 0 4px 12px var(--color-shadow);
         padding: var(--space-3);
         display: none;
+        z-index: 2000;
     }
     
     .nav-menu.active {
@@ -516,6 +520,8 @@ body {
     
     .mobile-menu-toggle {
         display: flex;
+        z-index: 2100;
+        position: relative;
     }
     
     .mobile-menu-toggle.active span:nth-child(1) {
