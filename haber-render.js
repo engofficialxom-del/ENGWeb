@@ -87,6 +87,7 @@ function hsCard(n, cfg, opts = {}) {
                 <div class="hs-meta">
                     ${n.etiket ? `<span class="hs-tag">${hsEsc(n.etiket)}</span>` : ''}
                     ${n.tarih ? `<span class="hs-date">${hsEsc(n.tarih)}</span>` : ''}
+                    ${opts.yeni && opts.yeni(n.id) ? '<span class="hs-yeni">Yeni</span>' : ''}
                 </div>
                 <h3 class="hs-title">${hsEsc(n.baslik)}</h3>
                 ${cfg.ozet && n.metin ? `<p class="hs-text">${hsEsc(n.metin)}</p>` : ''}

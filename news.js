@@ -15,6 +15,7 @@
     let items = [];
     let dots = [];
     let index = 0;
+    const T = window.ENGTakip;
 
     const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const slide = n => {
@@ -26,6 +27,7 @@
             <div class="news-body">
                 <div class="news-meta">
                     ${n.etiket ? `<span class="news-tag">${esc(n.etiket)}</span>` : ''}
+                    ${T && T.yeniMi(n.id) ? '<span class="news-yeni">Yeni</span>' : ''}
                     ${n.tarih ? `<time>${esc(n.tarih)}</time>` : ''}
                 </div>
                 <h3 class="news-title">${esc(n.baslik)}</h3>
@@ -58,6 +60,7 @@
         track.style.transform = `translateX(-${index * 100}%)`;
         const real = index % items.length;
         dots.forEach((d, k) => d.classList.toggle('active', k === real));
+        if (T && items[real].id) T.gor(items[real].id);
         counter.textContent = `${String(real + 1).padStart(2, '0')} / ${String(items.length).padStart(2, '0')}`;
         if (items.length > 1) {
             bar.style.animation = 'none';
@@ -89,6 +92,7 @@
             clearTimeout(t);
             if (!res.ok) throw new Error(res.status);
             const list = normalize(await res.json());
+            if (T) T.liste(list.map(n => n.id));
             render(list.length ? list : fallback());
             return true;
         } catch (e) {

@@ -402,6 +402,8 @@ a { color: inherit; }
 .news-track { display: flex; transition: transform .7s cubic-bezier(.65, 0, .35, 1); }
 .news-slide { flex: 0 0 100%; min-width: 0; display: flex; min-height: 220px; }
 .news-meta { display: flex; align-items: center; gap: var(--space-2); }
+.news-yeni { font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: #FF0808; padding: 1px 8px; border-radius: 2px; }
+.nav-link .nav-new { display: inline-grid; place-items: center; min-width: 17px; height: 17px; margin-left: 6px; padding: 0 5px; font-size: .66rem; font-weight: 800; line-height: 1; color: #fff; background: #FF0808; border-radius: 9px; vertical-align: 2px; }
 .news-tag { font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #000; background: var(--eng-white); padding: 1px 8px; border-radius: 2px; }
 .news-meta time { font-size: .85rem; font-weight: 700; color: #8A8A8A; }
 .news-title { font-size: clamp(1.3rem, 2.6vw, 1.75rem); font-weight: 800; color: var(--eng-white); line-height: 1.2; }

@@ -25,6 +25,7 @@
     <div id="site-footer"></div>
 
     <script src="layout.js"></script>
+    <script src="haber-takip.js"></script>
     <script src="script.js"></script>
     <script src="search.js"></script>
     <script src="haber-render.js"></script>
@@ -43,6 +44,12 @@
                 if (!n) return notFound('Haber bulunamadı');
                 document.title = `${n.baslik} - Engineer Networking Generation`;
                 hsRenderDetail(hero, body, n);
+                const T = window.ENGTakip;
+                if (T) {
+                    await T.gor(n.id);
+                    const k = await T.kac(n.id), meta = hero.querySelector('.hs-meta');
+                    if (k && meta) meta.insertAdjacentHTML('beforeend', `<span class="hs-views">👁 ${k.toLocaleString('tr-TR')} görüntülenme</span>`);
+                }
             } catch (e) { notFound('Habere şu an ulaşılamıyor'); }
         })();
     </script>

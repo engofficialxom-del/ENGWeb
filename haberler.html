@@ -23,6 +23,7 @@
     <div id="site-footer"></div>
 
     <script src="layout.js"></script>
+    <script src="haber-takip.js"></script>
     <script src="script.js"></script>
     <script src="search.js"></script>
     <script src="haber-render.js"></script>
@@ -34,7 +35,10 @@
             try {
                 const [items, ayar] = await Promise.all([hvHaberler(), hvAyar()]);
                 if (ayar && ayar.baslik) document.title = `${ayar.baslik} - Engineer Networking Generation`;
-                hsRenderPage(root, items, ayar);
+                const T = window.ENGTakip, ids = items.map(n => n.id);
+                if (T) T.liste(ids);
+                hsRenderPage(root, items, ayar, T ? { yeni: T.yeniMi } : {});
+                if (T) T.okundu(ids);
             } catch (e) {
                 root.innerHTML = '<div class="hs-empty">Haberlere şu an ulaşılamıyor. Lütfen daha sonra tekrar dene.</div>';
             }
