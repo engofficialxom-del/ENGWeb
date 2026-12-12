@@ -137,6 +137,14 @@ const departmentData = {
     }
 };
 
+// Sıradaki departman (liste sonunda başa döner)
+function nextBtn(deptId) {
+    const ids = Object.keys(departmentData);
+    const next = ids[(ids.indexOf(deptId) + 1) % ids.length];
+    if (!next || next === deptId) return '';
+    return `<a href="department.html?dept=${next}" class="btn btn-next">Devam et: ${departmentData[next].title} →</a>`;
+}
+
 // Load Department Content
 function loadDepartment() {
     const urlParams = new URLSearchParams(window.location.search);
@@ -245,6 +253,7 @@ function loadDepartment() {
     html += `
                     <div class="dept-back">
                         <a href="index.html#about" class="btn btn-primary">← Ana Sayfaya Dön</a>
+                        ${nextBtn(deptId)}
                     </div>
                 </div>
             </div>

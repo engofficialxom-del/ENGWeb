@@ -279,7 +279,10 @@ a { color: inherit; }
 .alert-section { border-left: 4px solid var(--eng-red); padding-left: var(--space-4); }
 .alert-section .dept-section-title { color: var(--eng-red); font-weight: 700; }
 
-.dept-back { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--eng-line); }
+.dept-back { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--eng-line); display: flex; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; }
+.btn-next { background: transparent; color: var(--eng-white); }
+.btn-next:hover { background: var(--eng-white); color: #000; }
+@media (max-width: 600px) { .dept-back .btn { flex: 1 1 100%; text-align: center; } }
 
 /* ---------- Footer (A-2234 alt bilgi) ---------- */
 .footer { background: var(--eng-bg-deep); border-top: 1px solid var(--eng-line); padding: var(--space-6) 0 var(--space-4); text-align: center; }
