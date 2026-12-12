@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haberler - Engineer Networking Generation</title>
+    <link rel="icon" href="images/eng-seffaf.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Nunito+Sans:wght@400;500;700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="haber-sayfa.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="content-section">
+        <div class="container" id="hsRoot">
+            <div class="hs-empty">Haberler yükleniyor...</div>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+
+    <script src="layout.js"></script>
+    <script src="script.js"></script>
+    <script src="search.js"></script>
+    <script src="haber-render.js"></script>
+    <script src="haber-veri.js"></script>
+
+    <script>
+        (async () => {
+            const root = document.getElementById('hsRoot');
+            try {
+                const [items, ayar] = await Promise.all([hvHaberler(), hvAyar()]);
+                if (ayar && ayar.baslik) document.title = `${ayar.baslik} - Engineer Networking Generation`;
+                hsRenderPage(root, items, ayar);
+            } catch (e) {
+                root.innerHTML = '<div class="hs-empty">Haberlere şu an ulaşılamıyor. Lütfen daha sonra tekrar dene.</div>';
+            }
+        })();
+    </script>
+</body>
+</html>

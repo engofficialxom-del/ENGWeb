@@ -3,7 +3,7 @@ const departmentData = {
     'core-ecosystem': {
         title: 'ENG Core Ecosystem',
         logo: 'images/core.png',
-        status: 'Departman Ekosistemi',
+        status: 'Ana Yapı',
         statusClass: 'status-main',
         function: 'Engineer Networking Generation organizasyonunun ana operasyonel yapısını oluşturan ekosistem birliğidir.',
         description: 'ENG Core Ecosystem, yazılım, elektronik, otomasyon ve e-ticaret alanlarında faaliyet gösteren tüm çekirdek departmanları bünyesinde barındıran ana organizasyonel yapıdır. 20 Aralık 2025 tarihinde marka kimliğinin daha kapsayıcı bir ifadeye kavuşması amacıyla oluşturulmuştur.',
@@ -35,13 +35,11 @@ const departmentData = {
         ]
     },
     'idra': {
-        title: 'IDRA - Independent Divisions and Research Arms',
-        titleTr: 'Bağımsız Birimler ve Araştırma Kolları',
-        logo: 'images/amblem-eng.png',
-        status: 'Araştırma Birliği',
+        title: 'IDRA',
+        logo: 'images/idra.png',
+        status: 'Ar-Ge Birliği',
         statusClass: 'status-main',
-        function: 'Temel bilimler ve disiplinler arası araştırma departmanlarını ortak bir çatı altında birleştiren bağımsız araştırma kolları birliğidir.',
-        description: '10 Ekim 2026 tarihinde, fizik, kimya ve ileri teknoloji araştırmaları alanında faaliyet gösteren departmanları bir araya getirmek amacıyla oluşturulmuştur. IDRA bünyesindeki birimler, özerk çalışma yapısı ile temel bilimler ve uygulamalı araştırmalarda bağımsızlık sergiler.',
+        function: 'Independent Divisions and Research Arms (IDRA); ENGCM yönetmenliği tarafından desteklenen, bağımsız birimlerden ve araştırma kollarından oluşan Ar-Ge departman birliğidir.',
         subdepartments: [
             {
                 name: 'ENG Institute of Physics and Chemistry',
@@ -75,6 +73,7 @@ const departmentData = {
         description: 'ENG Core Software, organizasyonun yazılım geliştirme faaliyetlerini yürüten ana departmanıdır. Enjo CODE markası altında faaliyet göstermektedir.',
         activities: [
             'Yazılım geliştirme ve sistem mimarisi',
+            'Backend ve frontend uygulama geliştirme',
             'API ve mikroservis mimarileri',
             'Veritabanı yönetimi ve optimizasyonu'
         ]
@@ -85,9 +84,11 @@ const departmentData = {
         status: 'Aktif',
         statusClass: 'status-active',
         function: 'Elektronik sistemlerin tasarımı, geliştirilmesi ve entegrasyonunun gerçekleştirildiği teknik birimdir.',
-        description: 'Elektronik mühendislik alanında donanım tasarımı, devre analizi ve elektronik sistem entegrasyonu ile ilgilenilmektedir.',
+        description: 'Elektronik mühendislik alanında donanım tasarımı, devre analizi ve elektronik sistem entegrasyonu hizmetleri sunmaktadır.',
         activities: [
+            'PCB tasarım ve üretim',
             'Elektronik devre analizi',
+            'Gömülü sistem geliştirme',
             'Sensör ve ölçüm sistemleri'
         ]
     },
@@ -149,7 +150,7 @@ function loadDepartment() {
                 <div class="container">
                     <h1 class="page-title">Departman Bulunamadı</h1>
                     <p class="page-subtitle">
-                        <a href="index.html#about" style="color: var(--color-accent);">Ana sayfaya dön</a>
+                        <a href="index.html#about">Ana sayfaya dön</a>
                     </p>
                 </div>
             </section>
@@ -158,6 +159,7 @@ function loadDepartment() {
     }
     
     const dept = departmentData[deptId];
+    document.title = `${dept.title} - Engineer Networking Generation`;
     
     let html = `
         <section class="page-hero">
@@ -165,19 +167,19 @@ function loadDepartment() {
                 <div class="dept-hero-header">
                     <div class="dept-hero-text">
                         <h1 class="page-title">${dept.title}</h1>
-                        ${dept.titleTr ? `<p class="page-subtitle" style="color: var(--color-text-secondary); margin-top: var(--space-2);">${dept.titleTr}</p>` : ''}
                         <span class="service-status ${dept.statusClass}">${dept.status}</span>
                     </div>
-                    ${dept.logo ? `<img src="${dept.logo}" alt="${dept.title}" class="dept-hero-logo">` : ''}
+                    ${dept.logo ? `<img src="${dept.logo}" alt="${dept.title}" class="dept-hero-logo" onerror="this.src='images/eng-seffaf.png'">` : ''}
                 </div>
             </div>
         </section>
+        <hr class="dept-hero-rule">
         
         <section class="content-section">
             <div class="container">
                 <div class="dept-detail">
                     <div class="dept-section">
-                        <h2 class="dept-section-title">İşlevi</h2>
+                        <h2 class="dept-section-title">İşlevi:</h2>
                         <p class="dept-text">${dept.function}</p>
                     </div>
     `;
@@ -185,7 +187,7 @@ function loadDepartment() {
     if (dept.description) {
         html += `
                     <div class="dept-section">
-                        <h2 class="dept-section-title">Açıklama</h2>
+                        <h2 class="dept-section-title">Açıklama:</h2>
                         <p class="dept-text">${dept.description}</p>
                     </div>
         `;
@@ -194,7 +196,7 @@ function loadDepartment() {
     if (dept.activities) {
         html += `
                     <div class="dept-section">
-                        <h2 class="dept-section-title">Faaliyet Alanları</h2>
+                        <h2 class="dept-section-title">Faaliyet Alanları:</h2>
                         <ul class="dept-activities">
                             ${dept.activities.map(activity => `<li>${activity}</li>`).join('')}
                         </ul>
@@ -205,7 +207,7 @@ function loadDepartment() {
     if (dept.subdepartments) {
         html += `
                     <div class="dept-section">
-                        <h2 class="dept-section-title">Bağlı Departmanlar</h2>
+                        <h2 class="dept-section-title">Bağlı Departmanlar:</h2>
                         <div class="subdepartments-grid">
                             ${dept.subdepartments.map(sub => `
                                 <a href="${sub.url}" class="subdept-card">
@@ -225,7 +227,7 @@ function loadDepartment() {
     if (dept.closureReason) {
         html += `
                     <div class="dept-section alert-section">
-                        <h2 class="dept-section-title">Kapanış Gerekçesi</h2>
+                        <h2 class="dept-section-title">Kapanış Gerekçesi:</h2>
                         <p class="dept-text">${dept.closureReason}</p>
                     </div>
         `;
@@ -234,7 +236,7 @@ function loadDepartment() {
     if (dept.futurePlan) {
         html += `
                     <div class="dept-section">
-                        <h2 class="dept-section-title">Gelecek Planlaması</h2>
+                        <h2 class="dept-section-title">Gelecek Planlaması:</h2>
                         <p class="dept-text">${dept.futurePlan}</p>
                     </div>
         `;

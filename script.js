@@ -49,42 +49,46 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Ensure page starts at the top
-window.addEventListener('load', function() {
-    setTimeout(function() {
-        window.scrollTo(0, 0);
-    }, 0);
-});
+// Scroll-spy: bulunulan bölümü işaretle, alt çizgiyi kaydır
+document.addEventListener('DOMContentLoaded', function () {
+    const menu = document.querySelector('.nav-menu');
+    if (!menu) return;
+    const links = Array.from(menu.querySelectorAll('.nav-link'));
+    const indicator = document.createElement('span');
+    indicator.className = 'nav-indicator';
+    menu.appendChild(indicator);
 
-// Prevent scroll restoration
-if ('scrollRestoration' in history) {
-    history.scrollRestoration = 'manual';
-}
+    const sections = links.map(link => {
+        const href = link.getAttribute('href');
+        if (!href.includes('#') && href !== 'index.html') return { link, el: null };
+        const id = href.includes('#') ? href.split('#')[1] : 'home';
+        return { link, el: document.getElementById(id) };
+    }).filter(s => s.el);
 
-// Mobile touch interaction for department cards
-document.addEventListener('DOMContentLoaded', function() {
-    const deptCards = document.querySelectorAll('.dept-logo-item');
-    
-    if (deptCards.length > 0 && 'ontouchstart' in window) {
-        let activeCard = null;
-        
-        deptCards.forEach(card => {
-            card.addEventListener('touchstart', function(e) {
-                // Remove active class from all cards
-                deptCards.forEach(c => c.classList.remove('touch-active'));
-                
-                // Add active class to touched card
-                this.classList.add('touch-active');
-                activeCard = this;
-            });
-        });
-        
-        // Remove active class when touching outside
-        document.addEventListener('touchstart', function(e) {
-            if (!e.target.closest('.dept-logo-item')) {
-                deptCards.forEach(c => c.classList.remove('touch-active'));
-                activeCard = null;
-            }
-        });
+    function setActive(link) {
+        links.forEach(l => l.classList.toggle('active', l === link));
+        if (!link) { indicator.style.opacity = 0; return; }
+        indicator.style.opacity = 1;
+        indicator.style.width = link.offsetWidth + 'px';
+        indicator.style.transform = `translateX(${link.offsetLeft}px)`;
     }
+
+    function update() {
+        if (!sections.length) { setActive(menu.querySelector('.nav-link.active')); return; }
+        const line = window.scrollY + window.innerHeight * 0.35;
+        let current = sections[0];
+        sections.forEach(s => { if (s.el.offsetTop <= line) current = s; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+            current = sections[sections.length - 1];
+        }
+        setActive(current.link);
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+        if (!ticking) { requestAnimationFrame(() => { update(); ticking = false; }); ticking = true; }
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    document.fonts && document.fonts.ready.then(update);
+    update();
 });

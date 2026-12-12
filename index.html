@@ -4,281 +4,215 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Engineer Networking Generation</title>
+    <link rel="icon" href="images/eng-seffaf.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Nunito+Sans:wght@400;500;700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1XMY8D3PN"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-R1XMY8D3PN');
-    </script>
 </head>
 <body>
-    <!-- Header / Navigation -->
-    <header class="header">
-        <div class="container">
-            <nav class="nav">
-                <div class="logo">
-                    <img src="images/eng-seffaf.png" alt="ENG Logo">
-                </div>
-                
-                <!-- Search Bar -->
-                <div class="search-container">
-                    <div class="search-box">
-                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="11" cy="11" r="8"></circle>
-                            <path d="m21 21-4.35-4.35"></path>
-                        </svg>
-                        <input type="text" class="search-input" id="searchInput" placeholder="Ara...">
-                        <button class="search-clear" id="searchClear" style="display: none;">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <line x1="18" y1="6" x2="6" y2="18"></line>
-                                <line x1="6" y1="6" x2="18" y2="18"></line>
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="search-results" id="searchResults"></div>
-                </div>
-                
-                <ul class="nav-menu">
-                    <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
-                    <li><a href="#about" class="nav-link">Hakkımızda</a></li>
-                    <li><a href="#contact" class="nav-link">İletişim</a></li>
-                </ul>
-                <button class="mobile-menu-toggle" aria-label="Menü">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </nav>
-        </div>
-    </header>
+    <div id="site-header"></div>
 
-    <!-- Hero Section -->
+    <!-- Hero (A-2234 kapak) -->
     <section id="home" class="hero">
-        <canvas id="particles-canvas"></canvas>
-        <div class="container">
-            <div class="hero-content">
+        <img src="images/eng-mark.png" alt="ENG" class="hero-mark">
+        <div class="hero-band">
+            <div class="container">
                 <h1 class="hero-title">Engineer Networking Generation</h1>
+                <hr class="hero-rule">
                 <p class="hero-subtitle">Geleceği Birlikte İnşa Ediyoruz</p>
             </div>
         </div>
-    </section>
-
-    <!-- Content Section -->
-    <section class="content-section">
-        <div class="container">
-            <h2 class="section-title">Hoş Geldiniz</h2>
-            <p class="section-description">
-                Engineer Networking Generation olarak, teknoloji ve mühendislik alanında yenilikçi çözümler sunuyoruz.
-            </p>
+        <div class="hero-meta container">
+            <p>ENGCM · Engineer Networking Generation Core Management</p>
         </div>
     </section>
 
-    <!-- Projects Preview Section -->
-    <section class="content-section projects-preview-section">
+    <!-- Hoş Geldiniz -->
+    <section class="content-section alt">
         <div class="container">
-            <h2 class="section-title">Projelerimiz</h2>
-            <p class="section-description" style="margin-bottom: var(--space-5);">
-                Engineer Networking Generation bünyesinde geliştirilen ve yürütülen projeler
-            </p>
-            
-            <div class="projects-preview-grid">
-                <div class="project-preview-card">
-                    <div class="project-preview-header">
-                        <img src="images/rc-eng.png" alt="RC Uçak Projesi" class="project-preview-logo">
-                        <h3 class="project-preview-title">RC Uçak Projesi</h3>
-                    </div>
-                    <p class="project-preview-description">
-                        Uzaktan kumandalı uçak tasarım ve geliştirme projesi. Modern aviyonik sistemler 
-                        ve gelişmiş kontrol mekanizmaları ile donatılmış deneysel model.
+            <div class="welcome-grid">
+                <div class="section-head">
+                    <h2 class="section-title">Hoş Geldiniz</h2>
+                    <hr class="section-rule">
+                    <p class="section-description">
+                        Engineer Networking Generation olarak, teknoloji ve mühendislik alanında yenilikçi çözümler sunuyoruz.
                     </p>
-                    <a href="projects.html" class="project-preview-btn">
-                        Daha fazla bilgi edin →
-                    </a>
                 </div>
 
-                <div class="project-preview-card">
-                    <div class="project-preview-header">
-                        <img src="images/xom-tls.png" alt="Yazılım Altyapıları" class="project-preview-logo">
-                        <h3 class="project-preview-title">Yazılım Altyapıları</h3>
+                <!-- Yenilikler (içerik: Firebase / ENG Haber Stüdyo) -->
+                <aside id="news" class="news" aria-label="Yenilikler">
+                    <div class="news-head">
+                        <span class="news-live"></span>
+                        <h2 class="news-label">Yenilikler</h2>
+                        <span class="news-count"></span>
                     </div>
-                    <p class="project-preview-description">
-                        Güvenli ve ölçeklenebilir yazılım altyapı çözümleri. Sunucu yönetimi, güvenlik 
-                        protokolleri ve ticari operasyonların merkezi sistemleri.
-                    </p>
-                    <a href="projects.html" class="project-preview-btn">
-                        Daha fazla bilgi edin →
-                    </a>
+                    <div class="news-viewport"><div class="news-track"></div></div>
+                    <div class="news-foot">
+                        <a href="haberler.html" class="news-all">Tüm haberler →</a>
+                        <div class="news-dots"></div>
+                    </div>
+                    <div class="news-progress"><span></span></div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projelerimiz -->
+    <section id="projects" class="content-section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Projelerimiz</h2>
+                <hr class="section-rule">
+                <p class="section-description">Engineer Networking Generation bünyesinde geliştirilen ve yürütülen projeler</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-card-head"><h3 class="service-title">RC Uçak Projesi</h3></div>
+                    <div class="service-body">
+                        <p class="service-description" style="margin-top:0">Uzaktan kumandalı uçak tasarım ve geliştirme projesi. Modern aviyonik sistemler ve gelişmiş kontrol mekanizmaları ile donatılmış deneysel model.</p>
+                        <a href="projects.html#lumini" class="project-link">Daha fazla bilgi edin →</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-head"><h3 class="service-title">Yazılım Altyapıları</h3></div>
+                    <div class="service-body">
+                        <p class="service-description" style="margin-top:0">Güvenli ve ölçeklenebilir yazılım altyapı çözümleri. Sunucu yönetimi, güvenlik protokolleri ve ticari operasyonların merkezi sistemleri.</p>
+                        <a href="projects.html#software" class="project-link">Daha fazla bilgi edin →</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="content-section about-section">
+    <!-- Hakkımızda -->
+    <section id="about" class="content-section alt">
         <div class="container">
-            <h2 class="section-title">Hakkımızda</h2>
-            <div class="about-content">
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3 class="timeline-title">Başlangıç ve İlk Adımlar</h3>
-                            <span class="timeline-date">2023 - 2024</span>
-                            <p class="timeline-description">
-                                Yazılım ekosistemine olan ilgi, sistemlerin arka plan mimarisini anlama çabalarıyla 2023 yılında başlamıştır. 
-                                Bu süreçte sektörel gelecek vizyonu şekillenmiş ve ilk girişim için <strong>"Enjo CODE"</strong> adı belirlenmiştir. 
-                                10 Mart 2024 tarihinde, yazılım alanındaki yönlendirmeler ve teşvikler neticesinde bir iş ortağının katılımıyla 
-                                <strong>"NetFork85"</strong> markası hedeflenmiştir.
-                            </p>
-                        </div>
-                    </div>
+            <div class="section-head">
+                <h2 class="section-title">Hakkımızda</h2>
+                <hr class="section-rule">
+            </div>
 
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3 class="timeline-title">Vizyon Genişlemesi ve Holding Yapılanması</h3>
-                            <span class="timeline-date">3 Şubat 2025</span>
-                            <p class="timeline-description">
-                                Yazılım odaklı faaliyetlerin, elektrik ve elektronik disiplinleriyle entegre edilmesiyle birlikte operasyonel 
-                                kapsam genişletilmiştir. Bu doğrultuda, tüm girişimleri tek bir çatı altında toplamak amacıyla 
-                                <strong>"Engineer Networking Generation"</strong> yapısı kurulmuş, zamanla bu isim kurumsal literatürde 
-                                <strong>"ENG"</strong> kısaltmasıyla benimsenmiştir.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3 class="timeline-title">Marka Evrimi ve Modern Ekosistem</h3>
-                            <span class="timeline-date">20 Aralık 2025 - 8 Mart 2026</span>
-                            <p class="timeline-description">
-                                20 Aralık 2025 tarihinde marka kimliğinin daha kapsayıcı bir ifadeye kavuşması amacıyla yapı 
-                                <strong>"ENG Core Ecosystem"</strong> olarak yeniden markalaştırılmıştır. 8 Mart 2026 tarihi itibarıyla 
-                                organizasyonel şema yeniden yapılandırılarak operasyonel birimler netleştirilmiştir.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3 class="timeline-title">Araştırma Kolları Birliği</h3>
-                            <span class="timeline-date">10 Ekim 2026</span>
-                            <p class="timeline-description">
-                                Temel bilimler ve disiplinler arası araştırma departmanlarını ortak bir çatı altında birleştirmek amacıyla 
-                                <strong>"Independent Divisions and Research Arms (IDRA)"</strong> yapılanması oluşturulmuştur. 
-                                Bu birlik, fizik, kimya ve ileri teknoloji araştırmalarında bağımsız çalışma özerkliği sunmaktadır.
-                            </p>
-                        </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Başlangıç ve İlk Adımlar</h3>
+                        <span class="timeline-date">2023 - 2024</span>
+                        <p class="timeline-description">
+                            Yazılım ekosistemine olan ilgi, sistemlerin arka plan mimarisini anlama çabalarıyla 2023 yılında başlamıştır.
+                            Bu süreçte sektörel gelecek vizyonu şekillenmiş ve ilk girişim için <strong>"Enjo CODE"</strong> adı belirlenmiştir.
+                            10 Mart 2024 tarihinde, yazılım alanındaki yönlendirmeler ve teşvikler neticesinde bir iş ortağının katılımıyla
+                            <strong>"NetFork85"</strong> markası hedeflenmiştir.
+                        </p>
                     </div>
                 </div>
 
-                <div class="developer-section">
-                    <div class="developer-header">
-                        <img src="images/eng-project.png" alt="ENG Logo" class="developer-logo">
-                        <div class="developer-text">
-                            <p class="developer-title">Engineer Networking Generation Çekirdek Yönetmeni (ENGCM)</p>
-                            <p class="developer-name">Selman Egemen ÖZTÜRK</p>
-                        </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Vizyon Genişlemesi ve Holding Yapılanması</h3>
+                        <span class="timeline-date">3 Şubat 2025</span>
+                        <p class="timeline-description">
+                            Yazılım odaklı faaliyetlerin, elektrik ve elektronik disiplinleriyle entegre edilmesiyle birlikte operasyonel
+                            kapsam genişletilmiştir. Bu doğrultuda, tüm girişimleri tek bir çatı altında toplamak amacıyla
+                            <strong>"Engineer Networking Generation"</strong> yapısı kurulmuş, zamanla bu isim kurumsal literatürde
+                            <strong>"ENG"</strong> kısaltmasıyla benimsenmiştir.
+                        </p>
                     </div>
                 </div>
 
-                <div class="organizational-structure">
-                    <h3 class="structure-title">Organizasyonel Yapı</h3>
-                    
-                    <!-- Holding Section -->
-                    <div class="holding-section">
-                        <div class="holding-header">
-                            <img src="images/eng-seffaf.png" alt="ENG Logo" class="holding-logo">
-                            <h4 class="holding-title">Engineer Networking Generation Group</h4>
-                        </div>
-                        <div class="holding-line"></div>
-                        <div class="holding-arrows">
-                            <svg class="arrow-down" viewBox="0 0 40 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M20 5 L20 50 M20 50 L15 45 M20 50 L25 45" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                            <svg class="arrow-down" viewBox="0 0 40 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M20 5 L20 50 M20 50 L15 45 M20 50 L25 45" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Marka Evrimi ve Modern Ekosistem</h3>
+                        <span class="timeline-date">20 Aralık 2025 - 8 Mart 2026</span>
+                        <p class="timeline-description">
+                            20 Aralık 2025 tarihinde marka kimliğinin daha kapsayıcı bir ifadeye kavuşması amacıyla yapı
+                            <strong>"ENG Core Ecosystem"</strong> olarak yeniden markalaştırılmıştır. 8 Mart 2026 tarihi itibarıyla
+                            organizasyonel şema yeniden yapılandırılarak operasyonel birimler netleştirilmiştir.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Araştırma Kolları Birliği</h3>
+                        <span class="timeline-date">10 Ekim 2026</span>
+                        <p class="timeline-description">
+                            Temel bilimler ve disiplinler arası araştırma departmanlarını ortak bir çatı altında birleştirmek amacıyla
+                            <strong>"Independent Divisions and Research Arms (IDRA)"</strong> yapılanması oluşturulmuştur. Bu birlik, fizik,
+                            kimya ve ileri teknoloji araştırmalarında bağımsız çalışma özerkliği sunmaktadır.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="director">
+                <img src="images/engcm-seal.png" alt="ENGCM">
+                <div>
+                    <span class="director-role">Engineer Networking Generation Çekirdek Yönetmeni (ENGCM)</span>
+                    <span class="director-name">Selman Egemen ÖZTÜRK</span>
+                </div>
+            </div>
+
+            <div class="organizational-structure">
+                <h3 class="sub-title">Organizasyonel Yapı:</h3>
+                <div class="engcm-top">
+                    <img src="images/engcm-seal.png" alt="ENGCM">
+                    <div>
+                        <h4>ENGCM</h4>
+                        <p>Engineer Networking Generation Core Management — Çekirdek Yönetmenlik</p>
+                    </div>
+                </div>
+                <div class="structure-grid">
+                    <div class="structure-section">
+                        <a href="department.html?dept=core-ecosystem" class="section-header-with-logo" style="text-decoration:none">
+                            <img src="images/core.png" alt="ENG Core Ecosystem" class="section-main-logo">
+                            <h4 class="structure-heading">ENG Core Ecosystem</h4>
+                        </a>
+                        <div class="dept-logo-list">
+                            <a href="department.html?dept=core-software" class="dept-logo-item">
+                                <img src="images/enjo-code.png" alt="Enjo CODE" class="dept-mini-logo">
+                                <span class="dept-mini-name">ENG Core Software (Enjo CODE)</span>
+                                <span class="dept-mini-arrow">→</span>
+                            </a>
+                            <a href="department.html?dept=core-electronics" class="dept-logo-item">
+                                <img src="images/eng-seffaf.png" alt="Electronics" class="dept-mini-logo">
+                                <span class="dept-mini-name">ENG Core Electronics</span>
+                                <span class="dept-mini-arrow">→</span>
+                            </a>
+                            <a href="department.html?dept=core-automations" class="dept-logo-item">
+                                <img src="images/eng-seffaf.png" alt="Automations" class="dept-mini-logo">
+                                <span class="dept-mini-name">ENG Core Automations</span>
+                                <span class="dept-mini-arrow">→</span>
+                            </a>
+                            <a href="department.html?dept=core-ecommerce" class="dept-logo-item">
+                                <img src="images/e-commerce.png" alt="E-commerce" class="dept-mini-logo">
+                                <span class="dept-mini-name">ENG Core E-commerce System</span>
+                                <span class="dept-mini-arrow">→</span>
+                            </a>
                         </div>
                     </div>
-                    
-                    <div class="structure-grid">
-                        <div class="structure-section">
-                            <div class="section-header-with-logo">
-                                <img src="images/core.png" alt="ENG Core Ecosystem" class="section-main-logo">
-                                <h4 class="structure-heading">ENG Core Ecosystem</h4>
+                    <div class="structure-section">
+                        <a href="department.html?dept=idra" class="section-header-with-logo" style="text-decoration:none">
+                            <img src="images/idra.png" alt="IDRA" class="section-main-logo" onerror="this.src='images/eng-seffaf.png'">
+                            <div>
+                                <h4 class="structure-heading">IDRA</h4>
+                                <span class="structure-sub">Independent Divisions and Research Arms</span>
                             </div>
-                            <div class="dept-logo-list">
-                                <div class="dept-card">
-                                    <div class="dept-card-header">
-                                        <img src="images/enjo-code.png" alt="Enjo CODE" class="dept-card-logo">
-                                        <span class="dept-card-name">ENG Core Software (Enjo CODE)</span>
-                                    </div>
-                                    <a href="department.html?dept=core-software" class="dept-learn-more-btn">
-                                        Daha fazla bilgi edin →
-                                    </a>
-                                </div>
-                                <div class="dept-card">
-                                    <div class="dept-card-header">
-                                        <img src="images/eng-seffaf.png" alt="Electronics" class="dept-card-logo">
-                                        <span class="dept-card-name">ENG Core Electronics</span>
-                                    </div>
-                                    <a href="department.html?dept=core-electronics" class="dept-learn-more-btn">
-                                        Daha fazla bilgi edin →
-                                    </a>
-                                </div>
-                                <div class="dept-card">
-                                    <div class="dept-card-header">
-                                        <img src="images/eng-seffaf.png" alt="Automations" class="dept-card-logo">
-                                        <span class="dept-card-name">ENG Core Automations</span>
-                                    </div>
-                                    <a href="department.html?dept=core-automations" class="dept-learn-more-btn">
-                                        Daha fazla bilgi edin →
-                                    </a>
-                                </div>
-                                <div class="dept-card">
-                                    <div class="dept-card-header">
-                                        <img src="images/e-commerce.png" alt="E-commerce" class="dept-card-logo">
-                                        <span class="dept-card-name">ENG Core E-commerce System</span>
-                                    </div>
-                                    <a href="department.html?dept=core-ecommerce" class="dept-learn-more-btn">
-                                        Daha fazla bilgi edin →
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="structure-section">
-                            <div class="section-header-with-logo">
-                                <img src="images/amblem-eng.png" alt="Independent Divisions" class="section-main-logo">
-                                <h4 class="structure-heading">Bağımsız Birimler ve Araştırma Kolları</h4>
-                                <p class="structure-subtitle">Independent Divisions and Research Arms</p>
-                            </div>
-                            <div class="dept-logo-list">
-                                <div class="dept-card">
-                                    <div class="dept-card-header">
-                                        <img src="images/eng-atom.png" alt="Physics" class="dept-card-logo">
-                                        <span class="dept-card-name">ENG Institute of Physics and Chemistry</span>
-                                    </div>
-                                    <a href="department.html?dept=institute-physics" class="dept-learn-more-btn">
-                                        Daha fazla bilgi edin →
-                                    </a>
-                                </div>
-                                <div class="dept-card">
-                                    <div class="dept-card-header">
-                                        <img src="images/teams-volker.png" alt="Teams Volker" class="dept-card-logo">
-                                        <span class="dept-card-name">ENG Teams Volker Groups</span>
-                                    </div>
-                                    <a href="department.html?dept=teams-volker" class="dept-learn-more-btn">
-                                        Daha fazla bilgi edin →
-                                    </a>
-                                </div>
-                            </div>
+                        </a>
+                        <div class="dept-logo-list">
+                            <a href="department.html?dept=institute-physics" class="dept-logo-item">
+                                <img src="images/eng-atom.png" alt="Physics" class="dept-mini-logo">
+                                <span class="dept-mini-name">ENG Institute of Physics and Chemistry</span>
+                                <span class="dept-mini-arrow">→</span>
+                            </a>
+                            <a href="department.html?dept=teams-volker" class="dept-logo-item">
+                                <img src="images/teams-volker.png" alt="Teams Volker" class="dept-mini-logo">
+                                <span class="dept-mini-name">ENG Teams Volker Groups</span>
+                                <span class="dept-mini-arrow">→</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -286,49 +220,79 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="content-section contact-section">
+    <!-- Hizmetler -->
+    <section id="services" class="content-section">
         <div class="container">
-            <h2 class="section-title">İletişim</h2>
-            <div class="contact-content">
-                <div class="contact-card">
-                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                        <polyline points="22,6 12,13 2,6"></polyline>
-                    </svg>
-                    <h3 class="contact-title">E-posta</h3>
-                    <a href="mailto:engofficial.xom@gmail.com" class="contact-link">engofficial.xom@gmail.com</a>
+            <div class="section-head">
+                <h2 class="section-title">Yazılım Altyapılarımız</h2>
+                <hr class="section-rule">
+                <p class="section-description">
+                    Gelişmiş teknoloji altyapılarımızla güvenli ve ölçeklenebilir çözümler sunuyoruz.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <img src="images/netfork85.png" alt="NetFork85" class="service-logo">
+                        <h3 class="service-title">NetFork85</h3>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-status status-inactive">İş Birliği Sona Erdi</span>
+                        <p class="service-description">
+                            "Engineer Networking Generation" (ENG Core) bünyesindeki "Core Ecosystem" birliğinde kullanılan;
+                            sunucu işlemlerinin yönetildiği ve üye kaydı gibi verilerin depolandığı bir yazılım altyapısıdır.
+                            Mevcut durumda söz konusu iş birliği sona ermiş bulunmaktadır.
+                        </p>
+                    </div>
                 </div>
-                
-                <div class="contact-card">
-                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                    </svg>
-                    <h3 class="contact-title">Telefon</h3>
-                    <a href="tel:+905306527962" class="contact-link">+90 530 652 79 62</a>
-                    <p class="contact-subtitle">Türkiye</p>
+
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <img src="images/xom-tls.png" alt="XOM TLS" class="service-logo">
+                        <h3 class="service-title">XOM TLS</h3>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-status status-development">Geliştirme Aşamasında</span>
+                        <p class="service-description">
+                            "Engineer Networking Generation Core Management" (ENGCM) tarafından geliştirme aşamasında olan
+                            bir yazılım altyapısıdır. Bu sistem üzerinde sunucu, güvenlik ve ticari operasyonların yürütülmesi
+                            planlanmaktadır.
+                        </p>
+                        <div class="service-launch"><strong>Lansman Tarihi:</strong> 20 Mart 2027</div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
+    <!-- İletişim -->
+    <section id="contact" class="content-section alt">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-copyright">
-                    <span class="copyright-symbol">©</span>
-                    <span>2026 Engineer Networking Generation - Tüm haklar saklıdır</span>
-                </div>
-                <div class="footer-partner">
-                    <img src="images/depilia-server.png" alt="Depilia Server" class="partner-logo">
+            <div class="section-head">
+                <h2 class="section-title">İletişim</h2>
+                <hr class="section-rule">
+            </div>
+            <div class="contact-card">
+                <img src="images/engcm-seal.png" alt="ENGCM">
+                <div>
+                    <h3>ENGCM</h3>
+                    <p>Engineer Networking Generation Core Management</p>
+                    <ul class="contact-list">
+                        <li><span>E-posta</span><a href="mailto:engofficial.xom@gmail.com">engofficial.xom@gmail.com</a></li>
+                        <li><span>Telefon</span><a href="tel:+905306527962">+90 530 652 79 62</a></li>
+                        <li><span>Konum</span>Türkiye</li>
+                    </ul>
                 </div>
             </div>
         </div>
-    </footer>
+    </section>
 
+    <div id="site-footer"></div>
+
+    <script src="layout.js"></script>
+    <script src="news.js"></script>
     <script src="script.js"></script>
     <script src="search.js"></script>
-    <script src="particles.js"></script>
 </body>
 </html>

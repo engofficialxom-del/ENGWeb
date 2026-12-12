@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haber - Engineer Networking Generation</title>
+    <link rel="icon" href="images/eng-seffaf.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Nunito+Sans:wght@400;500;700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="haber-sayfa.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="hd-hero" id="hdHero">
+        <div class="container hd-hero-in"><h1>Yükleniyor...</h1></div>
+    </section>
+    <hr class="hd-rule">
+    <section class="content-section" style="padding-top:0">
+        <div class="container" id="hdBody"></div>
+    </section>
+
+    <div id="site-footer"></div>
+
+    <script src="layout.js"></script>
+    <script src="script.js"></script>
+    <script src="search.js"></script>
+    <script src="haber-render.js"></script>
+    <script src="haber-veri.js"></script>
+
+    <script>
+        (async () => {
+            const id = new URLSearchParams(location.search).get('id');
+            const hero = document.getElementById('hdHero'), body = document.getElementById('hdBody');
+            const notFound = msg => {
+                hero.innerHTML = `<div class="container hd-hero-in"><h1>${msg}</h1></div>`;
+                body.innerHTML = '<div class="hd-body"><div class="hd-actions" style="border:0"><a class="hd-btn" href="haberler.html">← Tüm haberler</a></div></div>';
+            };
+            try {
+                const n = (await hvHaberler()).find(x => x.id === id);
+                if (!n) return notFound('Haber bulunamadı');
+                document.title = `${n.baslik} - Engineer Networking Generation`;
+                hsRenderDetail(hero, body, n);
+            } catch (e) { notFound('Habere şu an ulaşılamıyor'); }
+        })();
+    </script>
+</body>
+</html>

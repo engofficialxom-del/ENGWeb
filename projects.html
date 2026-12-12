@@ -4,194 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeler - Engineer Networking Generation</title>
+    <link rel="icon" href="images/eng-seffaf.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Nunito+Sans:wght@400;500;700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1XMY8D3PN"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-R1XMY8D3PN');
-    </script>
 </head>
 <body>
-    <!-- Header / Navigation -->
-    <header class="header">
-        <div class="container">
-            <nav class="nav">
-                <div class="logo">
-                    <img src="images/eng-seffaf.png" alt="ENG Logo">
-                </div>
-                
-                <!-- Search Bar -->
-                <div class="search-container">
-                    <div class="search-box">
-                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="11" cy="11" r="8"></circle>
-                            <path d="m21 21-4.35-4.35"></path>
-                        </svg>
-                        <input type="text" class="search-input" id="searchInput" placeholder="Ara...">
-                        <button class="search-clear" id="searchClear" style="display: none;">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <line x1="18" y1="6" x2="6" y2="18"></line>
-                                <line x1="6" y1="6" x2="18" y2="18"></line>
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="search-results" id="searchResults"></div>
-                </div>
-                
-                <ul class="nav-menu">
-                    <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
-                    <li><a href="index.html#about" class="nav-link">Hakkımızda</a></li>
-                    <li><a href="index.html#contact" class="nav-link">İletişim</a></li>
-                </ul>
-                <button class="mobile-menu-toggle" aria-label="Menü">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </nav>
-        </div>
-    </header>
+    <div id="site-header"></div>
 
-    <!-- Page Hero -->
     <section class="page-hero">
         <div class="container">
-            <div class="dept-hero-header">
-                <div class="dept-hero-text">
-                    <h1 class="page-title">Projelerimiz</h1>
-                    <p class="page-subtitle">Engineer Networking Generation bünyesinde geliştirilen ve yürütülen projeler</p>
+            <h1 class="page-title">Projelerimiz</h1>
+            <p class="page-subtitle">Engineer Networking Generation bünyesinde geliştirilen ve yürütülen projeler</p>
+        </div>
+    </section>
+    <hr class="dept-hero-rule">
+
+    <!-- RC Uçak Projesi -->
+    <section id="lumini" class="content-section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">RC Uçak Projesi</h2>
+                <hr class="section-rule">
+            </div>
+
+            <div class="project-feature">
+                <div class="project-feature-media">
+                    <img src="images/lumini-r01.png" alt="Lumini R-01">
                 </div>
-                <img src="images/rc-eng.png" alt="Projeler" class="dept-hero-logo">
+                <div class="project-feature-body">
+                    <h3 class="project-name">Lumini R-01</h3>
+                    <span class="service-status status-active">Tasarım Tamamlandı</span>
+                    <p class="service-description">
+                        Engineer Networking Generation bünyesinde tasarlanan ve geliştirilen uzaktan kumandalı uçak projesi.
+                        Modern aviyonik sistemler ve gelişmiş kontrol mekanizmaları ile donatılmış deneysel model.
+                    </p>
+                    <dl class="project-meta">
+                        <div><dt>Proje Başlangıcı</dt><dd>5 Eylül 2026</dd></div>
+                        <div><dt>Tasarım Bitişi</dt><dd>2 Aralık 2026</dd></div>
+                        <div><dt>Durum</dt><dd>Tasarım Tamamlandı</dd></div>
+                        <div><dt>Dosya</dt><dd>ENGCM · 0x003</dd></div>
+                    </dl>
+                    <div class="tags"><span>RC Uçak</span><span>Aviyonik</span><span>LoRa</span><span>ESP32</span></div>
+                </div>
+            </div>
+
+            <h3 class="sub-title" style="margin-top: var(--space-6)">Teknik Özet:</h3>
+            <div class="spec-band">
+                <table class="spec-table">
+                    <tr><th>Gövde</th><td>Fotoblok (foamboard), kritik noktalarda hafif destek elemanları</td></tr>
+                    <tr><th>İtki</th><td>Fırçasız motor A2212 1400KV, ESC ve pervane</td></tr>
+                    <tr><th>Güç</th><td>BMS entegre 3S 21700 Li-Ion batarya paketi, 2800 mAh</td></tr>
+                    <tr><th>Kontrol yüzeyleri</th><td>Aileron ve elevator, SG90 mikro servolar · hareket sınırı ±10 mm</td></tr>
+                    <tr><th>Aviyonik</th><td>ESP32 tabanlı uçuş kontrolü ve joystick'li kumanda vericisi</td></tr>
+                    <tr><th>Haberleşme</th><td>433 MHz LoRa kablosuz bağlantı</td></tr>
+                    <tr><th>Tahmini uçuş süresi</th><td>Yaklaşık 14 dakika (10 sn tam gaz kalkış + %70 gazda seyir)</td></tr>
+                </table>
             </div>
         </div>
     </section>
 
-    <!-- Projects Content -->
-    <section class="content-section">
+    <!-- Yazılım Altyapıları -->
+    <section id="software" class="content-section alt">
         <div class="container">
-            <div class="dept-detail">
-                
-                <!-- Yazılım Altyapıları -->
-                <div class="dept-section">
-                    <h2 class="dept-section-title">Yazılım Altyapıları</h2>
-                    
-                    <div class="projects-grid">
-                        <div class="project-card">
-                            <div class="project-header">
-                                <img src="images/xom-tls.png" alt="XOM TLS" class="project-icon">
-                                <div class="project-info">
-                                    <h3 class="project-title">XOM TLS</h3>
-                                    <span class="service-status status-development">Geliştirme Aşamasında</span>
-                                </div>
-                            </div>
-                            <p class="project-description">
-                                Engineer Networking Generation Core Management (ENGCM) tarafından geliştirilen 
-                                kapsamlı yazılım altyapısı. Sunucu yönetimi, güvenlik protokolleri ve ticari 
-                                operasyonların merkezi sistemi.
-                            </p>
-                            <div class="project-meta">
-                                <div class="project-meta-item">
-                                    <strong>Başlangıç:</strong> 2025
-                                </div>
-                                <div class="project-meta-item">
-                                    <strong>Planlanan Çıkış:</strong> 20 Mart 2027
-                                </div>
-                            </div>
-                            <div class="project-tags">
-                                <span class="project-tag">Backend</span>
-                                <span class="project-tag">Güvenlik</span>
-                                <span class="project-tag">E-ticaret</span>
-                            </div>
-                        </div>
-
-                        <div class="project-card project-card-inactive">
-                            <div class="project-header">
-                                <img src="images/netfork85.png" alt="NetFork85" class="project-icon">
-                                <div class="project-info">
-                                    <h3 class="project-title">NetFork85</h3>
-                                    <span class="service-status status-inactive">İş Birliği Sona Erdi</span>
-                                </div>
-                            </div>
-                            <p class="project-description">
-                                ENG Core Ecosystem bünyesinde kullanılan sunucu altyapısı ve üye yönetim sistemi. 
-                                İş birliği süreci sonlandırılmıştır.
-                            </p>
-                            <div class="project-meta">
-                                <div class="project-meta-item">
-                                    <strong>Başlangıç:</strong> 10 Mart 2024
-                                </div>
-                                <div class="project-meta-item">
-                                    <strong>Bitiş:</strong> 2025
-                                </div>
-                            </div>
-                            <div class="project-tags">
-                                <span class="project-tag">Backend</span>
-                                <span class="project-tag">Üye Sistemi</span>
-                            </div>
-                        </div>
+            <div class="section-head">
+                <h2 class="section-title">Yazılım Altyapıları</h2>
+                <hr class="section-rule">
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <img src="images/xom-tls.png" alt="XOM TLS" class="service-logo">
+                        <h3 class="service-title">XOM TLS</h3>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-status status-development">Geliştirme Aşamasında</span>
+                        <p class="service-description">
+                            Engineer Networking Generation Core Management (ENGCM) tarafından geliştirilen kapsamlı yazılım altyapısı.
+                            Sunucu yönetimi, güvenlik protokolleri ve ticari operasyonların merkezi sistemi.
+                        </p>
+                        <dl class="project-meta">
+                            <div><dt>Başlangıç</dt><dd>2025</dd></div>
+                            <div><dt>Planlanan Çıkış</dt><dd>20 Mart 2027</dd></div>
+                        </dl>
+                        <div class="tags"><span>Backend</span><span>Güvenlik</span><span>E-ticaret</span></div>
                     </div>
                 </div>
-
-                <!-- RC Uçak Projesi -->
-                <div class="dept-section">
-                    <h2 class="dept-section-title">RC Uçak Projesi</h2>
-                    
-                    <div class="projects-grid">
-                        <div class="project-card">
-                            <div class="project-header">
-                                <img src="images/rc-eng.png" alt="Lumini R-01" class="project-icon">
-                                <div class="project-info">
-                                    <h3 class="project-title">Lumini R-01</h3>
-                                    <span class="service-status status-development">Geliştirme Aşamasında</span>
-                                </div>
-                            </div>
-                            <p class="project-description">
-                                Engineer Networking Generation bünyesinde tasarlanan ve geliştirilen uzaktan 
-                                kumandalı uçak projesi. Modern aviyonik sistemler ve gelişmiş kontrol mekanizmaları 
-                                ile donatılmış deneysel model.
-                            </p>
-                            <div class="project-meta">
-                                <div class="project-meta-item">
-                                    <strong>Proje Başlangıcı:</strong> 5 Nisan 2026
-                                </div>
-                                <div class="project-meta-item">
-                                    <strong>Durum:</strong> Tasarım ve Geliştirme
-                                </div>
-                            </div>
-                            <div class="project-tags">
-                                <span class="project-tag">RC Uçak</span>
-                                <span class="project-tag">Aviyonik</span>
-                            </div>
-                        </div>
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <img src="images/netfork85.png" alt="NetFork85" class="service-logo">
+                        <h3 class="service-title">NetFork85</h3>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-status status-inactive">İş Birliği Sona Erdi</span>
+                        <p class="service-description">
+                            ENG Core Ecosystem bünyesinde kullanılan sunucu altyapısı ve üye yönetim sistemi.
+                            İş birliği süreci sonlandırılmıştır.
+                        </p>
+                        <dl class="project-meta">
+                            <div><dt>Başlangıç</dt><dd>10 Mart 2024</dd></div>
+                            <div><dt>Bitiş</dt><dd>2025</dd></div>
+                        </dl>
+                        <div class="tags"><span>Backend</span><span>Üye Sistemi</span></div>
                     </div>
                 </div>
+            </div>
 
-                <!-- Back Button -->
-                <div class="dept-back">
-                    <a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a>
-                </div>
+            <div class="dept-back">
+                <a href="index.html" class="btn btn-primary">← Ana Sayfaya Dön</a>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-copyright">
-                    <span class="copyright-symbol">©</span>
-                    <span>2026 Engineer Networking Generation - Tüm haklar saklıdır</span>
-                </div>
-                <div class="footer-partner">
-                    <img src="images/depilia-server.png" alt="Depilia Server" class="partner-logo">
-                </div>
-            </div>
-        </div>
-    </footer>
+    <div id="site-footer"></div>
 
+    <script src="layout.js"></script>
     <script src="script.js"></script>
     <script src="search.js"></script>
 </body>

@@ -8,46 +8,34 @@ const searchData = [
     { title: 'Enjo CODE', category: 'Hakkımızda', description: 'İlk girişim için belirlenen isim (2023)', url: 'index.html#about', keywords: 'enjo code başlangıç 2023' },
     { title: 'NetFork85 Markası', category: 'Hakkımızda', description: 'İş ortağı katılımıyla hedeflenen marka (10 Mart 2024)', url: 'index.html#about', keywords: 'netfork85 marka 2024 iş ortağı' },
     { title: 'ENG Kısaltması', category: 'Hakkımızda', description: 'Engineer Networking Generation kısaltması', url: 'index.html#about', keywords: 'eng kısaltma engineer networking generation' },
-    { title: 'ENG Core Ecosystem', category: 'Birlik', description: 'Ana operasyonel yapı ve ekosistem birliği (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon birlik' },
-    { title: 'IDRA (Independent Divisions and Research Arms)', category: 'Birlik', description: 'Araştırma departmanlarını birleştiren bağımsız birimler kolları (10 Ekim 2026)', url: 'department.html?dept=idra', keywords: 'idra independent divisions research arms bağımsız birimler araştırma kolları 10 ekim 2026 birlik fizik kimya' },
-    { title: 'Geliştirici', category: 'Hakkımızda', description: 'Selman Egemen ÖZTÜRK - Web sitesi geliştiricisi', url: 'index.html#about', keywords: 'geliştirici developer selman egemen öztürk' },
+    { title: 'ENG Core Ecosystem', category: 'Hakkımızda', description: 'Yeniden markalaştırma (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon' },
     
     // Departmanlar - ENG Core Ecosystem
-    { title: 'ENG Core Software (Enjo CODE)', category: 'Departman', description: 'Yazılım geliştirme ve sistem mimarisi departmanı', url: 'department.html?dept=core-software', keywords: 'yazılım software enjo code geliştirme api mikroservis veritabanı' },
-    { title: 'ENG Core Electronics', category: 'Departman', description: 'Elektronik sistemlerin tasarımı ve geliştirilmesi', url: 'department.html?dept=core-electronics', keywords: 'elektronik electronics devre analizi sensör ölçüm' },
-    { title: 'ENG Core Automations', category: 'Departman', description: 'Endüstriyel otomasyon ve süreç kontrolü (Planlanıyor)', url: 'department.html?dept=core-automations', keywords: 'otomasyon automation plc scada iot endüstri akıllı sistem' },
-    { title: 'ENG Core E-commerce System', category: 'Departman', description: 'Dijital ticaret platformları ve e-ticaret altyapı çözümleri (Planlanıyor)', url: 'department.html?dept=core-ecommerce', keywords: 'e-ticaret ecommerce dijital ticaret online satış ödeme platform envanter sipariş' },
+    { title: 'ENG Core Software (Enjo CODE)', category: 'Departman', description: 'Yazılım geliştirme ve sistem mimarisi departmanı', url: 'department.html?dept=core-software', keywords: 'yazılım software enjo code geliştirme backend frontend' },
+    { title: 'ENG Core Electronics', category: 'Departman', description: 'Elektronik sistemlerin tasarımı ve geliştirilmesi', url: 'department.html?dept=core-electronics', keywords: 'elektronik electronics pcb devre gömülü sistem' },
+    { title: 'ENG Core Automations', category: 'Departman', description: 'Endüstriyel otomasyon ve süreç kontrolü', url: 'department.html?dept=core-automations', keywords: 'otomasyon automation plc scada iot endüstri' },
+    { title: 'ENG Core E-commerce System', category: 'Departman', description: 'Dijital ticaret platformları ve e-ticaret altyapı çözümleri', url: 'department.html?dept=core-ecommerce', keywords: 'e-ticaret ecommerce dijital ticaret online satış ödeme platform' },
     
-    // Departmanlar - Bağımsız Birimler
-    { title: 'ENG Institute of Physics and Chemistry', category: 'Departman', description: 'Temel bilimler araştırma enstitüsü (Planlanıyor)', url: 'department.html?dept=institute-physics', keywords: 'fizik physics chemistry kimya araştırma enstitü bilim malzeme enerji idra' },
-    { title: 'ENG Teams Volker Groups', category: 'Departman', description: 'Grup bazlı iş birliği platformu (Geçici kapalı - 5 Eylül 2026)', url: 'department.html?dept=teams-volker', keywords: 'teams volker grup iş birliği kapalı 5 eylül 2026 yasa dışı adres sorgulama idra' },
+    // Departmanlar - IDRA
+    { title: 'IDRA', category: 'Departman Birliği', description: 'Independent Divisions and Research Arms - Ar-Ge birliği', url: 'department.html?dept=idra', keywords: 'idra ar-ge arge araştırma independent divisions research arms bağımsız birimler' },
+    { title: 'ENG Institute of Physics and Chemistry', category: 'Departman', description: 'Temel bilimler araştırma enstitüsü', url: 'department.html?dept=institute-physics', keywords: 'fizik chemistry kimya araştırma enstitü bilim malzeme enerji' },
+    { title: 'ENG Teams Volker Groups', category: 'Departman', description: 'Grup bazlı iş birliği platformu (Geçici kapalı)', url: 'department.html?dept=teams-volker', keywords: 'teams volker grup iş birliği kapalı 5 eylül 2026' },
     
     // Hizmetler - Yazılım Altyapıları
-    { title: 'Yazılım Altyapıları', category: 'Sayfa', description: 'Güvenli ve ölçeklenebilir yazılım altyapılarımız', url: 'projects.html', keywords: 'yazılım altyapı hizmetler services infrastructure' },
-    { title: 'NetFork85', category: 'Yazılım Altyapısı', description: 'Sunucu işlemleri ve üye kaydı altyapısı (İş birliği sona erdi)', url: 'projects.html', keywords: 'netfork85 sunucu üye kayıt altyapı sona erdi' },
-    { title: 'XOM TLS', category: 'Yazılım Altyapısı', description: 'Geliştirme aşamasında olan sistem (Çıkış: 20 Mart 2027)', url: 'projects.html', keywords: 'xom tls güvenlik ticari operasyon 2027 çıkış tarihi engcm' },
+    { title: 'NetFork85', category: 'Yazılım Altyapısı', description: 'Sunucu işlemleri ve üye kaydı altyapısı (İş birliği sona erdi)', url: 'index.html#services', keywords: 'netfork85 sunucu üye kayıt altyapı sona erdi' },
+    { title: 'XOM TLS', category: 'Yazılım Altyapısı', description: 'Geliştirme aşamasında olan sistem (Lansman: 20 Mart 2027)', url: 'index.html#services', keywords: 'xom tls güvenlik ticari operasyon 2027 lansman engcm' },
     
-    // Projeler
-    { title: 'Projeler', category: 'Sayfa', description: 'ENG bünyesinde geliştirilen ve yürütülen projeler', url: 'projects.html', keywords: 'projeler projects geliştirme' },
-    { title: 'Projelerimiz', category: 'Sayfa', description: 'RC Uçak ve Yazılım Altyapı projeleri', url: 'index.html#projects', keywords: 'projelerimiz projects rc uçak yazılım' },
-    
-    // RC Uçak Projesi
-    { title: 'Lumini R-01', category: 'RC Uçak Projesi', description: 'Uzaktan kumandalı uçak projesi - Modern aviyonik sistemler (Geliştirme Aşamasında)', url: 'projects.html', keywords: 'lumini r-01 rc uçak uzaktan kumanda aviyonik geliştirme 5 nisan 2026' },
-    { title: 'RC Uçak Projesi', category: 'Proje', description: 'Uzaktan kumandalı uçak tasarım ve geliştirme projesi', url: 'projects.html', keywords: 'rc uçak radio control uzaktan kumanda tasarım model aviyonik' },
-    
-    // İletişim
-    { title: 'İletişim', category: 'Sayfa', description: 'Bize ulaşın - E-posta ve telefon iletişim bilgileri', url: 'index.html#contact', keywords: 'iletişim contact e-posta email telefon phone engofficial' },
-    { title: 'Telefon', category: 'İletişim', description: 'Telefon: +90 530 652 79 62 (Türkiye)', url: 'index.html#contact', keywords: 'telefon phone iletişim türkiye 05306527962' },
-    
+    { title: 'İletişim', category: 'Sayfa', description: 'E-posta ve telefon', url: 'index.html#contact', keywords: 'iletişim contact engcm e-posta mail telefon' },
+
+    { title: 'Projelerimiz', category: 'Sayfa', description: 'RC Uçak Projesi ve yazılım altyapıları', url: 'projects.html', keywords: 'proje projeler yazılım altyapı' },
+    { title: 'Lumini R-01', category: 'Proje', description: 'RC Uçak Projesi (Başlangıç: 5 Eylül 2026 · Tasarım bitişi: 2 Aralık 2026)', url: 'projects.html#lumini', keywords: 'rc uçak lumini r-01 aviyonik lora esp32 model uçak' },
+    { title: 'Araştırma Kolları Birliği', category: 'Hakkımızda', description: 'IDRA yapılanması (10 Ekim 2026)', url: 'index.html#about', keywords: 'idra araştırma kolları birliği 2026' },
+
+    { title: 'Haberler', category: 'Sayfa', description: 'ENG haberleri ve duyurular', url: 'haberler.html', keywords: 'haber haberler duyuru yenilikler' },
+
     // Özel Konular
-    { title: 'ENGCM', category: 'Yönetim', description: 'Engineer Networking Generation Core Management - Çekirdek Yönetmenlik', url: 'index.html#about', keywords: 'engcm yönetim management çekirdek core' },
-    { title: 'Depilia Server', category: 'Partner', description: 'İş ortağı şirket', url: 'index.html', keywords: 'depilia server partner ortak şirket' },
-    
-    // Tarihler
-    { title: 'Kuruluş Tarihi', category: 'Tarih', description: 'Yazılım ekosistemine ilgi 2023 yılında başladı', url: 'index.html#about', keywords: '2023 başlangıç kuruluş tarih' },
-    { title: 'Marka Evrimi', category: 'Tarih', description: 'ENG Core Ecosystem olarak yeniden markalaşma (20 Aralık 2025)', url: 'index.html#about', keywords: '20 aralık 2025 marka evrim' },
-    { title: 'Organizasyonel Yeniden Yapılanma', category: 'Tarih', description: 'Operasyonel birimler netleştirildi (8 Mart 2026)', url: 'index.html#about', keywords: '8 mart 2026 yapılanma organizasyon' },
-    { title: 'IDRA Kuruluşu', category: 'Tarih', description: 'Araştırma departmanları birliği oluşturuldu (10 Ekim 2026)', url: 'index.html#about', keywords: '10 ekim 2026 idra araştırma birliği' }
+    { title: 'ENGCM', category: 'Yönetim', description: 'Engineer Networking Generation Core Management - Çekirdek Yönetmenlik', url: 'index.html#about', keywords: 'engcm yönetim management çekirdek' },
+    { title: 'Depilia Server', category: 'Partner', description: 'İş ortağı şirket', url: 'index.html', keywords: 'depilia server partner ortak şirket' }
 ];
 
 // Search Functionality
@@ -55,24 +43,12 @@ document.addEventListener('DOMContentLoaded', function() {
     const searchInput = document.getElementById('searchInput');
     const searchClear = document.getElementById('searchClear');
     const searchResults = document.getElementById('searchResults');
-    let searchTimeout = null;
-    let isMobile = window.innerWidth <= 768;
-    
-    // Update mobile check on resize
-    window.addEventListener('resize', function() {
-        isMobile = window.innerWidth <= 768;
-    });
     
     if (!searchInput) return;
     
     // Input event
     searchInput.addEventListener('input', function() {
-        const query = this.value.trim().toLowerCase();
-        
-        // Clear previous timeout
-        if (searchTimeout) {
-            clearTimeout(searchTimeout);
-        }
+        const query = this.value.trim().toLocaleLowerCase('tr');
         
         // Show/hide clear button
         searchClear.style.display = query ? 'flex' : 'none';
@@ -85,9 +61,9 @@ document.addEventListener('DOMContentLoaded', function() {
         // Search with scoring
         const results = searchData.map(item => {
             let score = 0;
-            const titleLower = item.title.toLowerCase();
-            const descLower = item.description.toLowerCase();
-            const keywordsLower = item.keywords.toLowerCase();
+            const titleLower = item.title.toLocaleLowerCase('tr');
+            const descLower = item.description.toLocaleLowerCase('tr');
+            const keywordsLower = item.keywords.toLocaleLowerCase('tr');
             
             // Exact title match - highest priority
             if (titleLower === query) score += 100;
@@ -111,13 +87,6 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Display results
         displayResults(results, query);
-        
-        // Auto-hide on mobile after 3 seconds of results showing
-        if (isMobile && results.length > 0) {
-            searchTimeout = setTimeout(function() {
-                searchResults.classList.remove('active');
-            }, 3000);
-        }
     });
     
     // Clear button
@@ -178,7 +147,7 @@ function displayResults(results, query) {
 function highlightText(text, query) {
     if (!query) return text;
     const regex = new RegExp(`(${escapeRegex(query)})`, 'gi');
-    return text.replace(regex, '<strong>$1</strong>');
+    return text.replace(regex, '<mark>$1</mark>');
 }
 
 function escapeRegex(string) {
