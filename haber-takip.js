@@ -1,12 +1,14 @@
 // Haber takibi: görüntülenme sayacı (cihaz başına 1) + "Yeni" rozeti
 window.ENGTakip = (function () {
     const DB = 'https://news-16daa-default-rtdb.asia-southeast1.firebasedatabase.app';
-    const K_GOR = 'eng-gorulen', K_SAY = 'eng-sayildi';
+    const K_GOR = 'eng-gorulen', K_SAY = 'eng-sayildi', K_CZ = 'eng-cihaz-bildirildi';
+    const BOT = navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternal|whatsapp|telegram/i.test(navigator.userAgent);
     const oku = k => { try { const v = JSON.parse(localStorage.getItem(k)); return Array.isArray(v) ? v : null; } catch (e) { return null; } };
     const yaz = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v.slice(-300))); } catch (e) {} };
 
     let gorulen = oku(K_GOR);          // null = ilk ziyaret
     let sayildi = oku(K_SAY) || [];
+    let czBildirildi = oku(K_CZ) || [];
     let aktif = [];
 
     const yeniMi = id => !!id && !!gorulen && !gorulen.includes(id);
@@ -43,6 +45,7 @@ window.ENGTakip = (function () {
                 if (h.model) ad = (/^SM-/.test(h.model) ? 'Samsung ' : '') + h.model;
                 else if (h.platform === 'Windows') ad = parseInt(h.platformVersion) >= 13 ? 'Windows 11 PC' : 'Windows 10 PC';
                 else if (h.platform === 'macOS') ad = 'Mac';
+                else if (h.platform === 'Chrome OS') ad = 'Chromebook';
             }
         } catch (e) {}
         if (!ad) {
@@ -71,12 +74,20 @@ window.ENGTakip = (function () {
         }
         if (!r.ok) throw 0;
     }
+    // Cihaz adı sayaçtan bağımsız: daha önce sayılmış ama cihazı bildirilmemiş ziyaretçiler de eklenir
+    async function cihazBildir(id) {
+        if (czBildirildi.includes(id)) return;
+        czBildirildi.push(id); yaz(K_CZ, czBildirildi);
+        try { await artir(`${DB}/cihaz/${encodeURIComponent(id)}/${encodeURIComponent(await cihazAdi())}.json`); }
+        catch (e) { czBildirildi = czBildirildi.filter(x => x !== id); yaz(K_CZ, czBildirildi); }
+    }
     async function say(id) {
+        if (BOT) return;
+        cihazBildir(id);
         if (sayildi.includes(id)) return;
         sayildi.push(id); yaz(K_SAY, sayildi);
         try { await artir(`${DB}/sayac/${encodeURIComponent(id)}.json`); }
-        catch (e) { sayildi = sayildi.filter(x => x !== id); yaz(K_SAY, sayildi); return; }
-        try { await artir(`${DB}/cihaz/${encodeURIComponent(id)}/${encodeURIComponent(await cihazAdi())}.json`); } catch (e) {}
+        catch (e) { sayildi = sayildi.filter(x => x !== id); yaz(K_SAY, sayildi); }
     }
     function gor(id) { if (!id) return; okundu([id]); return say(id); }
     async function kac(id) {
