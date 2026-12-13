@@ -66,4 +66,16 @@
         return;
     }
     ciz('ac');
+
+    // İzni cihaz kendisi sorsun: ilk dokunuşta bir kez (tarayıcılar dokunmadan sormaya izin vermiyor)
+    const K = 'eng-bildirim-soruldu';
+    let soruldu = false; try { soruldu = !!localStorage.getItem(K); } catch (e) {}
+    if (!soruldu) {
+        const ilk = () => {
+            ['pointerdown', 'keydown'].forEach(t => removeEventListener(t, ilk, true));
+            try { localStorage.setItem(K, '1'); } catch (e) {}
+            if (Notification.permission === 'default') ac();
+        };
+        ['pointerdown', 'keydown'].forEach(t => addEventListener(t, ilk, true));
+    }
 })();
