@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Haber - Engineer Networking Generation</title>
     <link rel="icon" href="images/eng-seffaf.png">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="images/app-180.png">
+    <meta name="theme-color" content="#0A0A0A">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Nunito+Sans:wght@400;500;700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
@@ -26,6 +29,7 @@
 
     <script src="layout.js"></script>
     <script src="haber-takip.js"></script>
+    <script src="fcm-config.js"></script>
     <script src="script.js"></script>
     <script src="search.js"></script>
     <script src="haber-render.js"></script>
@@ -53,5 +57,6 @@
             } catch (e) { notFound('Habere şu an ulaşılamıyor'); }
         })();
     </script>
+    <script src="bildirim.js"></script>
 </body>
 </html>
