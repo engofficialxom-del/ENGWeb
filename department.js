@@ -139,7 +139,9 @@ const departmentData = {
 
 // Sıradaki departman (liste sonunda başa döner)
 function nextBtn(deptId) {
-    const ids = Object.keys(departmentData);
+    // Ana sayfadaki Organizasyonel Yapı sırası
+    const ids = ['core-ecosystem', 'core-software', 'core-electronics', 'core-automations', 'core-ecommerce',
+        'idra', 'institute-physics', 'teams-volker'].filter(id => departmentData[id]);
     const next = ids[(ids.indexOf(deptId) + 1) % ids.length];
     if (!next || next === deptId) return '';
     return `<a href="department.html?dept=${next}" class="btn btn-next">Devam et: ${departmentData[next].title} →</a>`;
