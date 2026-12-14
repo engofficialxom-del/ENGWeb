@@ -1,7 +1,7 @@
 // Ortak header & footer — tek yerden yönetilir (A-2234)
 (function () {
     const path = location.pathname;
-    const onIndex = !/(department|projects|haberler|haber)\.html$/.test(path);
+    const onIndex = !/(department|projects|haberler|haber|engcm)(\.html)?$/.test(path);
     const onProjects = /projects\.html$/.test(path);
     const onNews = /haber(ler)?\.html$/.test(path);
     const p = onIndex ? '' : 'index.html';
@@ -43,8 +43,10 @@
     const footer = `
     <footer class="footer">
         <div class="container">
+            <a href="engcm.html" class="footer-cm" aria-label="ENGCM Yönetmenlik">
             <img src="images/engcm-seal.png" alt="ENGCM" class="footer-seal">
             <div class="footer-mark">ENGCM</div>
+            </a>
             <div class="footer-standard">A-2234 Standards</div>
             <div class="footer-logos">
                 <img src="images/depilia-server.png" alt="Depilia Server" class="partner-logo">

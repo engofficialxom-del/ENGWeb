@@ -10,6 +10,8 @@ const searchData = [
     { title: 'ENG Kısaltması', category: 'Hakkımızda', description: 'Engineer Networking Generation kısaltması', url: 'index.html#about', keywords: 'eng kısaltma engineer networking generation' },
     { title: 'ENG Core Ecosystem', category: 'Hakkımızda', description: 'Yeniden markalaştırma (20 Aralık 2025)', url: 'department.html?dept=core-ecosystem', keywords: 'core ecosystem 2025 markalaşma ana yapı organizasyon' },
     
+    { title: 'ENGCM Yönetmenlik', category: 'Sayfa', description: 'Çekirdek Yönetmen, yönetim şeması ve yönetmenlik kararları', url: 'engcm.html', keywords: 'engcm yönetmenlik yönetmen çekirdek ceo selman egemen öztürk genel müdür kararlar core management' },
+
     // Departmanlar - ENG Core Ecosystem
     { title: 'ENG Core Software (Enjo CODE)', category: 'Departman', description: 'Yazılım geliştirme ve sistem mimarisi departmanı', url: 'department.html?dept=core-software', keywords: 'yazılım software enjo code geliştirme backend frontend' },
     { title: 'ENG Core Electronics', category: 'Departman', description: 'Elektronik sistemlerin tasarımı ve geliştirilmesi', url: 'department.html?dept=core-electronics', keywords: 'elektronik electronics pcb devre gömülü sistem' },
