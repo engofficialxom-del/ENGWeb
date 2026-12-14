@@ -300,10 +300,14 @@ a { color: inherit; }
     .nav { flex-wrap: wrap; }
     .mobile-menu-toggle { display: flex; }
     .nav-menu {
-        position: absolute; top: var(--header-h); left: 0; right: 0;
-        flex-direction: column; background: var(--eng-band);
-        padding: var(--space-3); display: none; box-shadow: 0 8px 16px rgba(0,0,0,.4);
+        position: absolute; top: 100%; left: 0; right: 0;   /* arama kutusunun altından başlasın */
+        flex-direction: column; gap: 0; background: #050505;
+        border-top: 1px solid var(--eng-line); border-bottom: 1px solid var(--eng-line);
+        padding: var(--space-2) var(--space-3) var(--space-3); display: none;
+        max-height: calc(100dvh - 130px); overflow-y: auto;
+        box-shadow: 0 24px 40px rgba(0,0,0,.85);
     }
+    .nav-menu .nav-link { padding: var(--space-3); border-bottom: 1px solid #141414; }
     .nav-menu.active { display: flex; }
     .nav-link { text-align: center; }
     .nav-link.active { border-bottom-color: var(--eng-white); }
