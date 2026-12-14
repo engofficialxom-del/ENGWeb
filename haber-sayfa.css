@@ -2,7 +2,7 @@
    ENG Haberler sayfası — A-2234 (site + Haber Stüdyo ortak)
    Bu dosya iki yerde birebir aynıdır: site/ ve ENG Studio/
    ========================================================= */
-:root { --hs-white: #fff; --hs-band: #161616; --hs-surface: #0E0E0E; --hs-line: #222; --hs-muted: #8A8A8A; --hs-text: #C9C9C9; }
+:root { --hs-white: #fff; --hs-band: #000; --hs-surface: #0A0A0A; --hs-line: #1E1E1E; --hs-muted: #8A8A8A; --hs-text: #C9C9C9; }
 .hs { font-family: "Nunito Sans", "Segoe UI", Arial, sans-serif; color: var(--hs-text); }
 .hs * { box-sizing: border-box; }
 
@@ -88,7 +88,7 @@
 .hd-hero { position: relative; background: var(--hs-band); min-height: 260px; display: flex; align-items: flex-end; overflow: hidden; }
 .hd-hero.has-img { min-height: 420px; background: #000; }
 .hd-hero .hd-bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(.3) brightness(.7); }
-.hd-hero.has-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #1F1F1F 0%, rgba(31,31,31,.85) 25%, rgba(0,0,0,.45) 60%, rgba(0,0,0,.15) 100%); }
+.hd-hero.has-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #000 0%, rgba(0,0,0,.85) 25%, rgba(0,0,0,.45) 60%, rgba(0,0,0,.15) 100%); }
 .hd-hero-in { font-family: "Nunito Sans", "Segoe UI", Arial, sans-serif; position: relative; z-index: 1; width: 100%; padding-top: 40px; padding-bottom: 32px; }
 .hd-hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; color: var(--hs-white); line-height: 1.1; margin: 12px 0 0; max-width: 900px; }
 .hd-rule { height: 8px; background: var(--hs-white); border: 0; margin: 0; }
