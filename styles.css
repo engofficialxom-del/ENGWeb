@@ -534,15 +534,20 @@ a.cm-node:hover { border-color: var(--eng-white); }
 /* ---------- Ana sayfa: şehre göre siluet ---------- */
 .hero-top { position: relative; padding: 120px 0 96px; overflow: hidden; }
 .hero-top .hero-mark { position: relative; z-index: 1; margin-bottom: 0; filter: drop-shadow(0 0 14px #000) drop-shadow(0 0 6px #000); }
-.hero-scene { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-end; pointer-events: none;
-    opacity: 0; transition: opacity 1.4s ease; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 45%); mask-image: linear-gradient(to bottom, transparent 0%, #000 45%); }
-.hero-scene.on { opacity: .38; }
+.hero-scene { position: absolute; inset: 0 0 26px 0; display: flex; justify-content: center; align-items: flex-end; pointer-events: none;
+    opacity: 0; transition: opacity 1.4s ease; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%); mask-image: linear-gradient(to bottom, transparent 0%, #000 22%); }
+.hero-scene.on { opacity: 1; }
+.hero-sublogo { position: relative; z-index: 1; display: block; margin: var(--space-3) auto 0; opacity: 0; transform: translateY(6px);
+    transition: opacity 1s ease .5s, transform 1s ease .5s; filter: drop-shadow(0 0 10px #000) drop-shadow(0 0 4px #000); }
+.hero-sublogo.on { opacity: 1; transform: none; }
+.hero-sublogo.is-core { height: 30px; width: auto; }
+.hero-sublogo.is-idra { height: 64px; width: auto; }
 .hero-scene img { height: 100%; width: min(1100px, 100%); object-fit: contain; object-position: center bottom; }
-.hero-place { position: absolute; right: var(--space-4); bottom: 10px; z-index: 1; font-size: .72rem; font-weight: 800; letter-spacing: .08em;
+.hero-place { position: absolute; right: var(--space-4); bottom: 4px; z-index: 1; font-size: .72rem; font-weight: 800; letter-spacing: .08em;
     text-transform: uppercase; color: var(--eng-muted); opacity: 0; transition: opacity 1.4s ease .4s; }
 .hero-place.on { opacity: .8; }
 @media (max-width: 640px) {
     .hero-top { padding: 72px 0 52px; }
-    .hero-scene img { width: 150%; max-width: none; }
-    .hero-place { right: 50%; transform: translateX(50%); bottom: 6px; white-space: nowrap; }
+    .hero-scene img { width: 112%; max-width: none; }
+    .hero-place { right: 50%; transform: translateX(50%); bottom: 4px; white-space: nowrap; }
 }

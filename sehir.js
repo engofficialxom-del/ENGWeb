@@ -17,10 +17,13 @@
         '63': ['sanliurfa', 'Şanlıurfa', 'Göbeklitepe'],
         '25': ['erzurum', 'Erzurum', 'Çifte Minareli Medrese'],
         '61': ['trabzon', 'Trabzon', 'Sümela Manastırı'],
-        '38': ['kayseri', 'Kayseri', 'Erciyes ve Kayseri Kalesi']
+        '38': ['kayseri', 'Kayseri', 'Erciyes ve Kayseri Kalesi'],
+        '09': ['aydin', 'Aydın', 'Afrodisias Tetrapylon']
     };
     const ADLAR = { ankara: '06', istanbul: '34', izmir: '35', bursa: '16', antalya: '07', konya: '42', nevsehir: '50',
-        canakkale: '17', edirne: '22', sanliurfa: '63', urfa: '63', erzurum: '25', trabzon: '61', kayseri: '38' };
+        canakkale: '17', edirne: '22', sanliurfa: '63', urfa: '63', erzurum: '25', trabzon: '61', kayseri: '38', aydin: '09' };
+    // ENG logosunun altında birlik logosu
+    const ALT_LOGO = { '06': ['images/core.png', 'Core Ecosystem', 'is-core'], '09': ['images/idra.png', 'IDRA', 'is-idra'] };
     const sade = t => (t || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
         .replace(/ı/g, 'i').replace(/[^a-z]/g, '');
 
@@ -34,6 +37,13 @@
         not.className = 'hero-place';
         not.textContent = `${ad} · ${yer}`;
         kutu.prepend(sahne);
+        const lg = ALT_LOGO[kod];
+        if (lg) {
+            const im = document.createElement('img');
+            im.src = lg[0]; im.alt = lg[1]; im.className = 'hero-sublogo ' + lg[2];
+            kutu.querySelector('.hero-mark').after(im);
+            im.onload = () => requestAnimationFrame(() => im.classList.add('on'));
+        }
         kutu.appendChild(not);
         sahne.querySelector('img').onload = () => requestAnimationFrame(() => { sahne.classList.add('on'); not.classList.add('on'); });
     }
