@@ -52,7 +52,43 @@
     const sade = t => (t || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
         .replace(/ı/g, 'i').replace(/[^a-z]/g, '');
 
+    // Avrupa bayrağı (12 altın yıldız, lacivert zemin, 3:2) — dalgalı, küçük
+    function avrupaBayragi() {
+        const fh = 40, fw = 60, A = 3.2, ph = 0.6, px = 4, py = 6;
+        const warp = (u, v) => [px + u, py + v + A * Math.sin(2 * Math.PI * u / fw * 1.1 + ph) * (u / fw)];
+        const pd = pts => 'M' + pts.map(p => p.map(n => n.toFixed(2)).join(',')).join(' L') + ' Z';
+        const body = [];
+        for (let i = 0; i <= 24; i++) body.push(warp(fw * i / 24, 0));
+        for (let i = 0; i <= 8; i++) body.push(warp(fw, fh * i / 8));
+        for (let i = 24; i >= 0; i--) body.push(warp(fw * i / 24, fh));
+        let yildiz = '';
+        for (let k = 0; k < 12; k++) {
+            const t = k / 12 * 2 * Math.PI, cu = fw / 2 + fh / 3 * Math.sin(t), cv = fh / 2 - fh / 3 * Math.cos(t), r = fh / 18;
+            const p = [];
+            for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.382 : r; p.push(warp(cu + rr * Math.cos(a), cv + rr * Math.sin(a))); }
+            yildiz += `<path d="${pd(p)}" fill="#FFCC00"/>`;
+        }
+        return `<svg viewBox="0 0 70 100" aria-label="Avrupa bayrağı" role="img">
+<line x1="${px}" y1="2" x2="${px}" y2="100" stroke="#A9CBFF" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="${px}" cy="3" r="2" fill="#A9CBFF" fill-opacity=".8"/>
+<path d="${pd(body)}" fill="#003399"/>${yildiz}
+<path d="${pd(body)}" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/></svg>`;
+    }
+
+    function temizle() {
+        kutu.querySelectorAll('.hero-scene, .hero-place, .hero-sublogo, .hero-eu').forEach(el => {
+            el.classList.remove('on');
+            setTimeout(() => el.remove(), 900);
+        });
+    }
+
+    let simdiki = null;   // 'kod|yaka'
     function goster(kod, yedekAd, yaka) {
+        const anahtar = (kod || yedekAd || '') + '|' + (yaka || '');
+        if (anahtar === simdiki) return;
+        const ilk = simdiki === null;
+        simdiki = anahtar;
+        if (!ilk) temizle();
         const s = SEHIR[kod];
         const [dosya, ad, yer] = s || ['ankara', IL_AD[kod] || yedekAd || 'Türkiye', 'Anıtkabir'];
         const sahne = document.createElement('div');
@@ -70,19 +106,28 @@
             im.onload = () => requestAnimationFrame(() => im.classList.add('on'));
         }
         kutu.appendChild(not);
+        let ab = null;
+        if (yaka === 'avrupa') {
+            ab = document.createElement('div');
+            ab.className = 'hero-eu';
+            ab.title = 'Avrupa Yakası';
+            ab.innerHTML = avrupaBayragi();
+            kutu.appendChild(ab);
+        }
+        const ac = () => requestAnimationFrame(() => { sahne.classList.add('on'); not.classList.add('on'); if (ab) ab.classList.add('on'); });
         // SVG sayfaya gömülür ki yaka rengi çizgilere uygulanabilsin
         fetch(`images/sehir/${dosya}.svg`).then(r => r.text()).then(t => {
             sahne.innerHTML = t;
             const svg = sahne.querySelector('svg');
             if (svg) { svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', yer); }
-            requestAnimationFrame(() => { sahne.classList.add('on'); not.classList.add('on'); });
+            ac();
         }).catch(() => {
             sahne.innerHTML = `<img src="images/sehir/${dosya}.svg" alt="${yer}">`;
-            sahne.querySelector('img').onload = () => requestAnimationFrame(() => { sahne.classList.add('on'); not.classList.add('on'); });
+            sahne.querySelector('img').onload = ac;
         });
     }
 
-    // Deneme için: ?sehir=34 ya da ?sehir=istanbul
+    // Deneme için: ?sehir=34 ya da ?sehir=istanbul (&yaka=avrupa|anadolu)
     const prm = new URLSearchParams(location.search), q = prm.get('sehir');
     if (q) {
         const k = SEHIR[q] || AVRUPA_IL[q] ? q : ADLAR[sade(q)];
@@ -90,12 +135,19 @@
         if (k) return goster(k, null, yaka);
     }
 
-    const ctl = new AbortController();
-    setTimeout(() => ctl.abort(), 3000);
-    fetch('/api/konum', { signal: ctl.signal }).then(r => r.ok ? r.json() : null).then(k => {
-        if (!k || k.ulke !== 'TR') return;                      // yurt dışı: sahne yok
-        const kod = SEHIR[k.bolge] || AVRUPA_IL[k.bolge] ? k.bolge : ADLAR[sade(k.sehir)];
-        const bolge = kod || k.bolge;
-        goster(kod, k.sehir, yakaBul(bolge, k.enlem, k.boylam));
-    }).catch(() => {});
+    // Konum: açılışta ve sekme açıkken 15 saniyede bir yenilenir; değişirse sahne yumuşakça değişir
+    function konumAl() {
+        if (document.hidden) return;
+        const ctl = new AbortController();
+        setTimeout(() => ctl.abort(), 3000);
+        fetch('/api/konum', { signal: ctl.signal, cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(k => {
+            if (!k) return;
+            if (k.ulke !== 'TR') { if (simdiki) { temizle(); simdiki = ''; } return; }   // yurt dışı: sahne yok
+            const kod = SEHIR[k.bolge] || AVRUPA_IL[k.bolge] ? k.bolge : ADLAR[sade(k.sehir)];
+            goster(kod, k.sehir, yakaBul(kod || k.bolge, k.enlem, k.boylam));
+        }).catch(() => {});
+    }
+    konumAl();
+    setInterval(konumAl, 15000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) konumAl(); });
 })();

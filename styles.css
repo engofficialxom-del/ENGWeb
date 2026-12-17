@@ -560,3 +560,9 @@ a.cm-node:hover { border-color: var(--eng-white); }
     .hero-scene img, .hero-scene svg { width: 112%; max-width: none; }
     .hero-place { right: 50%; transform: translateX(50%); bottom: 4px; white-space: nowrap; }
 }
+
+.hero-eu { position: absolute; right: calc(var(--space-4) + 8px); bottom: 30px; z-index: 1; width: 62px; opacity: 0; transform: translateY(6px);
+    transition: opacity 1.2s ease .6s, transform 1.2s ease .6s; filter: drop-shadow(0 0 8px rgba(0, 51, 153, .45)); }
+.hero-eu.on { opacity: .95; transform: none; }
+.hero-eu svg { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) { .hero-eu { right: var(--space-3); bottom: 28px; width: 38px; } }
