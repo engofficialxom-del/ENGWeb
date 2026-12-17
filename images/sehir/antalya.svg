@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax meet">
+<path d="M120,356 Q126.0,256.0 135,156" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M135.0,156.0 Q119.0,144.2 103.1,158.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M135.0,156.0 Q125.2,136.1 115.5,142.1" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M135.0,156.0 Q135.0,133.0 135.0,136.0" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M135.0,156.0 Q144.8,136.1 154.5,142.1" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M135.0,156.0 Q151.0,144.2 166.9,158.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M135.0,156.0 Q119.0,144.2 103.1,158.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M135.0,156.0 Q118.6,154.4 102.2,178.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1080,356 Q1072.8,246.0 1062,136" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M1062.0,136.0 Q1046.0,124.2 1030.1,138.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1062.0,136.0 Q1052.2,116.1 1042.5,122.1" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1062.0,136.0 Q1062.0,113.0 1062.0,116.0" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1062.0,136.0 Q1071.8,116.1 1081.5,122.1" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1062.0,136.0 Q1078.0,124.2 1093.9,138.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1062.0,136.0 Q1046.0,124.2 1030.1,138.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1062.0,136.0 Q1045.6,134.4 1029.2,158.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M826.0,286.0 h68.0 v70.0 h-68.0 Z" fill="#000" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M834.0,56.0 h52.0 v230.0 h-52.0 Z" fill="#000" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="840.5" y1="60.0" x2="840.5" y2="284.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+<line x1="847.0" y1="60.0" x2="847.0" y2="284.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+<line x1="853.5" y1="60.0" x2="853.5" y2="284.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+<line x1="860.0" y1="60.0" x2="860.0" y2="284.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+<line x1="866.5" y1="60.0" x2="866.5" y2="284.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+<line x1="873.0" y1="60.0" x2="873.0" y2="284.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+<line x1="879.5" y1="60.0" x2="879.5" y2="284.0" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+<path d="M828.0,44.0 h64.0 v12.0 h-64.0 Z" fill="#000" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M846.0,16.0 h28.0 v28.0 h-28.0 Z" fill="#000" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M844,16 L860,-16 L876,16 Z" fill="#000" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M210.0,116.0 h60.0 v240.0 h-60.0 Z" fill="#000" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M206.0,108.0 h68.0 v8.0 h-68.0 Z" fill="#000" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M770.0,116.0 h60.0 v240.0 h-60.0 Z" fill="#000" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M766.0,108.0 h68.0 v8.0 h-68.0 Z" fill="#000" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M270.0,166.0 h500.0 v190.0 h-500.0 Z" fill="#000" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M264.0,148.0 h512.0 v18.0 h-512.0 Z" fill="#000" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M270.0,132.0 h500.0 v16.0 h-500.0 Z" fill="#000" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M292.0,356 V246.0 A61.3,61.3 0 0 1 414.7,246.0 V356" fill="#000" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="280.0" y1="356.0" x2="280.0" y2="206.0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<line x1="426.7" y1="356.0" x2="426.7" y2="206.0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M458.7,356 V246.0 A61.3,61.3 0 0 1 581.3,246.0 V356" fill="#000" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="446.7" y1="356.0" x2="446.7" y2="206.0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<line x1="593.3" y1="356.0" x2="593.3" y2="206.0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M625.3,356 V246.0 A61.3,61.3 0 0 1 748.0,246.0 V356" fill="#000" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="613.3" y1="356.0" x2="613.3" y2="206.0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<line x1="760.0" y1="356.0" x2="760.0" y2="206.0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<line x1="0.0" y1="356.0" x2="1200.0" y2="356.0" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="1"/>
+</svg>

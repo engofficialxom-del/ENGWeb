@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax meet">
+<path d="M0,220 L200,140 L360,180 L520,120 L700,190 L880,130 L1040,170 L1200,140" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" opacity="0.45"/>
+<path d="M320.0,236.0 h560.0 v120.0 h-560.0 Z" fill="#000" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M510.0,166.0 h180.0 v190.0 h-180.0 Z" fill="#000" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M550,356 V246 Q600,181 650,246 V356" fill="#000" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M516.0,172.0 h168.0 v184.0 h-168.0 Z" fill="#000" stroke="#fff" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M522.0,178.0 h156.0 v178.0 h-156.0 Z" fill="#000" stroke="#fff" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M528.0,184.0 h144.0 v172.0 h-144.0 Z" fill="#000" stroke="#fff" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M510.0,26.0 h40.0 v140.0 h-40.0 Z" fill="#000" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="516.7" y1="30.0" x2="516.7" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="523.4" y1="30.0" x2="523.4" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="530.1" y1="30.0" x2="530.1" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="536.8" y1="30.0" x2="536.8" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="543.5" y1="30.0" x2="543.5" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<path d="M506.0,56.0 h48.0 v6.0 h-48.0 Z" fill="#000" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="510.0" y1="26.0" x2="550.0" y2="26.0" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="1"/>
+<path d="M650.0,26.0 h40.0 v140.0 h-40.0 Z" fill="#000" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="656.7" y1="30.0" x2="656.7" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="663.4" y1="30.0" x2="663.4" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="670.1" y1="30.0" x2="670.1" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="676.8" y1="30.0" x2="676.8" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<line x1="683.5" y1="30.0" x2="683.5" y2="162.0" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+<path d="M646.0,56.0 h48.0 v6.0 h-48.0 Z" fill="#000" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="650.0" y1="26.0" x2="690.0" y2="26.0" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="1"/>
+<path d="M333.2,346.0 V272.8 A16.8,16.8 0 0 1 366.8,272.8 V346.0" fill="none" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M393.2,346.0 V272.8 A16.8,16.8 0 0 1 426.8,272.8 V346.0" fill="none" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M453.2,346.0 V272.8 A16.8,16.8 0 0 1 486.8,272.8 V346.0" fill="none" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M713.2,346.0 V272.8 A16.8,16.8 0 0 1 746.8,272.8 V346.0" fill="none" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M773.2,346.0 V272.8 A16.8,16.8 0 0 1 806.8,272.8 V346.0" fill="none" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M833.2,346.0 V272.8 A16.8,16.8 0 0 1 866.8,272.8 V346.0" fill="none" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="0.0" y1="356.0" x2="1200.0" y2="356.0" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="1"/>
+</svg>

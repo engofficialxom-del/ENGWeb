@@ -134,7 +134,7 @@ a { color: inherit; }
 .search-no-results { padding: var(--space-4); text-align: center; color: var(--eng-muted); }
 
 /* ---------- Hero (A-2234 kapak bandı) ---------- */
-.hero { padding: var(--space-7) 0 0; text-align: center; }
+.hero { padding: 0; text-align: center; }
 .hero-mark { width: 200px; margin: 0 auto var(--space-5); }
 .hero-band { background: var(--eng-band); padding: var(--space-6) 0; }
 .hero-title {
@@ -529,4 +529,20 @@ a.cm-node:hover { border-color: var(--eng-white); }
 @media (max-width: 640px) {
     .cm-dec-state { position: static; display: inline-block; margin-top: var(--space-2); }
     .director-go { display: none; }
+}
+
+/* ---------- Ana sayfa: şehre göre siluet ---------- */
+.hero-top { position: relative; padding: 120px 0 96px; overflow: hidden; }
+.hero-top .hero-mark { position: relative; z-index: 1; margin-bottom: 0; filter: drop-shadow(0 0 14px #000) drop-shadow(0 0 6px #000); }
+.hero-scene { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-end; pointer-events: none;
+    opacity: 0; transition: opacity 1.4s ease; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 45%); mask-image: linear-gradient(to bottom, transparent 0%, #000 45%); }
+.hero-scene.on { opacity: .38; }
+.hero-scene img { height: 100%; width: min(1100px, 100%); object-fit: contain; object-position: center bottom; }
+.hero-place { position: absolute; right: var(--space-4); bottom: 10px; z-index: 1; font-size: .72rem; font-weight: 800; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--eng-muted); opacity: 0; transition: opacity 1.4s ease .4s; }
+.hero-place.on { opacity: .8; }
+@media (max-width: 640px) {
+    .hero-top { padding: 72px 0 52px; }
+    .hero-scene img { width: 150%; max-width: none; }
+    .hero-place { right: 50%; transform: translateX(50%); bottom: 6px; white-space: nowrap; }
 }
