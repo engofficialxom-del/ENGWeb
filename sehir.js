@@ -114,7 +114,10 @@
     const YAKA_AD = { avrupa: 'Avrupa Yakası', anadolu: 'Anadolu Yakası' };
 
     // ENG logosunun altında birlik logosu
-    const ALT_LOGO = { '06': ['images/core.png', 'Core Ecosystem', 'is-core'], '09': ['images/idra.png', 'IDRA', 'is-idra'] };
+    const ALT_LOGO = {
+        '06': [['images/index-group.png', 'Index Group', 'is-index'], ['images/core.png', 'Core Ecosystem', 'is-core'], ['images/engcm-seal.png', 'ENGCM', 'is-engcm']],
+        '09': [['images/idra.png', 'IDRA', 'is-idra']]
+    };
     const sade = t => (t || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
         .replace(/ı/g, 'i').replace(/[^a-z]/g, '');
 
@@ -164,12 +167,14 @@
         not.className = 'hero-place';
         not.textContent = `${ad}${yaka && BOGAZ[kod] ? ' (' + YAKA_AD[yaka] + ')' : ''} · ${yer}`;
         kutu.prepend(sahne);
-        const lg = ALT_LOGO[kod];
-        if (lg) {
-            const im = document.createElement('img');
-            im.src = lg[0]; im.alt = lg[1]; im.className = 'hero-sublogo ' + lg[2];
-            kutu.querySelector('.hero-mark').after(im);
-            im.onload = () => requestAnimationFrame(() => im.classList.add('on'));
+        const lgs = ALT_LOGO[kod];
+        if (lgs) {
+            const sira = document.createElement('div');
+            sira.className = 'hero-sublogo';
+            lgs.forEach(([src, alt, cls]) => { const im = document.createElement('img'); im.src = src; im.alt = alt; im.className = cls; sira.appendChild(im); });
+            kutu.querySelector('.hero-mark').after(sira);
+            Promise.all([...sira.querySelectorAll("img")].map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; })))
+                .then(() => requestAnimationFrame(() => sira.classList.add('on')));
         }
         kutu.appendChild(not);
         let ab = null;

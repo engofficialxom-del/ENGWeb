@@ -540,8 +540,13 @@ a.cm-node:hover { border-color: var(--eng-white); }
 .hero-sublogo { position: relative; z-index: 1; display: block; margin: var(--space-3) auto 0; opacity: 0; transform: translateY(6px);
     transition: opacity 1s ease .5s, transform 1s ease .5s; filter: drop-shadow(0 0 10px #000) drop-shadow(0 0 4px #000); }
 .hero-sublogo.on { opacity: 1; transform: none; }
-.hero-sublogo.is-core { height: 30px; width: auto; }
-.hero-sublogo.is-idra { height: 64px; width: auto; }
+.hero-sublogo { display: flex; justify-content: center; align-items: center; gap: var(--space-4); }
+.hero-sublogo img { display: block; width: auto; }
+.hero-sublogo .is-core { height: 30px; }
+.hero-sublogo .is-idra { height: 64px; }
+.hero-sublogo .is-index { height: 44px; }
+.hero-sublogo .is-engcm { height: 52px; }
+@media (max-width: 640px) { .hero-sublogo { gap: var(--space-3); } .hero-sublogo .is-core { height: 22px; } .hero-sublogo .is-index { height: 32px; } .hero-sublogo .is-engcm { height: 38px; } }
 .hero-scene img { height: 100%; width: min(1100px, 100%); object-fit: contain; object-position: center bottom; }
 .hero-scene svg { height: 100%; width: min(1100px, 100%); }
 .hero-scene .kalem path[stroke] { transition: stroke 1.2s ease; }
