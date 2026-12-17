@@ -18,7 +18,7 @@
         '25': ['erzurum', 'Erzurum', 'Çifte Minareli Medrese'],
         '61': ['trabzon', 'Trabzon', 'Sümela Manastırı'],
         '38': ['kayseri', 'Kayseri', 'Erciyes ve Kayseri Kalesi'],
-        '09': ['aydin', 'Aydın', 'Afrodisias Tetrapylon']
+        '09': ['aydin', 'Aydın', 'Priene Athena Tapınağı']
     };
     const ADLAR = { ankara: '06', istanbul: '34', izmir: '35', bursa: '16', antalya: '07', konya: '42', nevsehir: '50',
         canakkale: '17', edirne: '22', sanliurfa: '63', urfa: '63', erzurum: '25', trabzon: '61', kayseri: '38', aydin: '09' };
