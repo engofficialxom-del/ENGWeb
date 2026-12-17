@@ -6,6 +6,8 @@ module.exports = (req, res) => {
     res.end(JSON.stringify({
         ulke: h('x-vercel-ip-country'),            // TR
         bolge: h('x-vercel-ip-country-region'),     // ISO 3166-2 → Türkiye'de plaka kodu (06, 34...)
-        sehir: h('x-vercel-ip-city')
+        sehir: h('x-vercel-ip-city'),
+        enlem: parseFloat(h('x-vercel-ip-latitude')) || null,
+        boylam: parseFloat(h('x-vercel-ip-longitude')) || null
     }));
 };

@@ -543,11 +543,20 @@ a.cm-node:hover { border-color: var(--eng-white); }
 .hero-sublogo.is-core { height: 30px; width: auto; }
 .hero-sublogo.is-idra { height: 64px; width: auto; }
 .hero-scene img { height: 100%; width: min(1100px, 100%); object-fit: contain; object-position: center bottom; }
+.hero-scene svg { height: 100%; width: min(1100px, 100%); }
+.hero-scene .kalem path[stroke] { transition: stroke 1.2s ease; }
+.hero-scene.yaka-avrupa .kalem path[stroke] { stroke: #A9CBFF; }
+.hero-scene.yaka-anadolu .kalem path[stroke] { stroke: #FFB0B0; }
+.hero-scene.yaka-avrupa .kalem { opacity: .6; }
+.hero-scene.yaka-anadolu .kalem { opacity: .6; }
+.hero-scene::before { content: ''; position: absolute; inset: 15% 10% 0; pointer-events: none; opacity: 0; transition: opacity 1.4s ease; }
+.hero-scene.yaka-avrupa::before { background: radial-gradient(ellipse at 50% 85%, rgba(70,130,255,.16), transparent 65%); opacity: 1; }
+.hero-scene.yaka-anadolu::before { background: radial-gradient(ellipse at 50% 85%, rgba(255,60,60,.15), transparent 65%); opacity: 1; }
 .hero-place { position: absolute; right: var(--space-4); bottom: 4px; z-index: 1; font-size: .72rem; font-weight: 800; letter-spacing: .08em;
     text-transform: uppercase; color: var(--eng-muted); opacity: 0; transition: opacity 1.4s ease .4s; }
 .hero-place.on { opacity: .8; }
 @media (max-width: 640px) {
     .hero-top { padding: 72px 0 52px; }
-    .hero-scene img { width: 112%; max-width: none; }
+    .hero-scene img, .hero-scene svg { width: 112%; max-width: none; }
     .hero-place { right: 50%; transform: translateX(50%); bottom: 4px; white-space: nowrap; }
 }
